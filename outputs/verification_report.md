@@ -1,7 +1,7 @@
 # Dashboard & Memo Verification Report
 
 **Verified Timestamp:** 2026-12-12  
-**Source Data:** `output/cleaned_reconciled_output.csv`, `output/before_after_quality_table.csv`, `output/qa_results.csv`
+**Source Data:** `outputs/cleaned_reconciled_output.csv`, `outputs/before_after_quality_table.csv`, `outputs/qa_results.csv`
 
 ## 1. Independent KPI Recomputation vs. Dashboard
 
@@ -29,5 +29,5 @@
 - **Cross-document numeric consistency:** `0` mismatches found across `memo.md`, `app.py`, `dashboard_snapshot.png`, `dashboard.html`, `before_after_quality_table.csv`, and `cleaned_reconciled_output.csv`.
 
 ## 4. Streamlit Headless Boot Verification
-- Command: `python -m streamlit run output/app.py --server.headless true --server.port 8599`
+- Command: `python -m streamlit run scripts/app.py --server.headless true --server.port 8601`
 - Health check (`/_stcore/health`): **HTTP 200 (`ok`)** — **PASS**

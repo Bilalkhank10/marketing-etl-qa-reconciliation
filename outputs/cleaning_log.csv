@@ -1311,7 +1311,7 @@ meta_ads_export.csv,2025-03-06|120211450000010006|120211450000020061,removed,sup
 meta_ads_export.csv,2025-03-06|120211450000010006|120211450000020062,removed,superseded_ad_row_kept_latest,ad_set_id,"spend=7767.31,purchases=4.0",,7767.31,PKR
 meta_ads_export.csv,2025-03-07|120211450000010006|120211450000020061,removed,superseded_ad_row_kept_latest,ad_set_id,"spend=10162.03,purchases=2.0",,10162.03,PKR
 meta_ads_export.csv,2025-03-07|120211450000010006|120211450000020062,removed,exact_duplicate_ad_row,ad_set_id,"spend=7023.73,purchases=0.0",,7023.73,PKR
-shopify_or_crm_leads.csv,LD-4001,normalized,email_trimmed_lowercased,customer_email,KINZA.MALIK@GMAIL.COM,kinza.malik@gmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4001,normalized,email_trimmed_lowercased,customer_email,KINZA.MALIK@GMAIL.COM,kinza.malik@gmail.com,0.0,
 shopify_or_crm_leads.csv,#NA1231,normalized,email_trimmed_lowercased,customer_email,iqra.qureshi@gmail.com ,iqra.qureshi@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA1244,normalized,email_trimmed_lowercased,customer_email,ZAINAB.NAWAZ@ICLOUD.COM,zainab.nawaz@icloud.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA1340,normalized,email_trimmed_lowercased,customer_email,AMNA.SHEIKH35@GMAIL.COM,amna.sheikh35@gmail.com,0.0,PKR
@@ -1327,7 +1327,7 @@ shopify_or_crm_leads.csv,#NA1770,normalized,email_trimmed_lowercased,customer_em
 shopify_or_crm_leads.csv,#NA1777,normalized,email_trimmed_lowercased,customer_email,Misbah.Malik@Gmail.Com,misbah.malik@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA1783,normalized,email_trimmed_lowercased,customer_email,Hoor.Baig@Gmail.Com,hoor.baig@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA1784,normalized,email_trimmed_lowercased,customer_email,Mehwish.Malik@Gmail.Com,mehwish.malik@gmail.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-4169,normalized,email_trimmed_lowercased,customer_email,yumna.ali65@gmail.com ,yumna.ali65@gmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4169,normalized,email_trimmed_lowercased,customer_email,yumna.ali65@gmail.com ,yumna.ali65@gmail.com,0.0,
 shopify_or_crm_leads.csv,#NA1841,normalized,email_trimmed_lowercased,customer_email,Anum.Khan@Gmail.Com,anum.khan@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA1875,normalized,email_trimmed_lowercased,customer_email,areeba.nawaz66@icloud.com ,areeba.nawaz66@icloud.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA1885,normalized,email_trimmed_lowercased,customer_email,misbah.mirza92@gmail.com ,misbah.mirza92@gmail.com,0.0,PKR
@@ -1339,7 +1339,7 @@ shopify_or_crm_leads.csv,#NA2098,normalized,email_trimmed_lowercased,customer_em
 shopify_or_crm_leads.csv,#NA2126,normalized,email_trimmed_lowercased,customer_email,ANUM.JAVED@GMAIL.COM,anum.javed@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA2163,normalized,email_trimmed_lowercased,customer_email,hoor.farooq52@gmail.com ,hoor.farooq52@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA2175,normalized,email_trimmed_lowercased,customer_email,MEHWISH.IQBAL@GMAIL.COM,mehwish.iqbal@gmail.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-4261,normalized,email_trimmed_lowercased,customer_email,Sidra.Butt@Outlook.Com,sidra.butt@outlook.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4261,normalized,email_trimmed_lowercased,customer_email,Sidra.Butt@Outlook.Com,sidra.butt@outlook.com,0.0,
 shopify_or_crm_leads.csv,#NA2355,normalized,email_trimmed_lowercased,customer_email,HANIA.BAIG@YAHOO.COM,hania.baig@yahoo.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA2392,normalized,email_trimmed_lowercased,customer_email,Fatima.Raza@Gmail.Com,fatima.raza@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA2454,normalized,email_trimmed_lowercased,customer_email,ayesha.raza11@gmail.com ,ayesha.raza11@gmail.com,0.0,PKR
@@ -1349,14 +1349,14 @@ shopify_or_crm_leads.csv,#NA2562,normalized,email_trimmed_lowercased,customer_em
 shopify_or_crm_leads.csv,#NA2575,normalized,email_trimmed_lowercased,customer_email,MARYAM.NAWAZ@YAHOO.COM,maryam.nawaz@yahoo.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA2619,normalized,email_trimmed_lowercased,customer_email,UZMA.FAROOQ@OUTLOOK.COM,uzma.farooq@outlook.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA2692,normalized,email_trimmed_lowercased,customer_email,Noor.Chaudhry@Gmail.Com,noor.chaudhry@gmail.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-4349,normalized,email_trimmed_lowercased,customer_email,Ayesha.Ansari@Gmail.Com,ayesha.ansari@gmail.com,0.0,nan
-shopify_or_crm_leads.csv,LD-4354,normalized,email_trimmed_lowercased,customer_email,hania.siddiqui25@gmail.com ,hania.siddiqui25@gmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4349,normalized,email_trimmed_lowercased,customer_email,Ayesha.Ansari@Gmail.Com,ayesha.ansari@gmail.com,0.0,
+shopify_or_crm_leads.csv,LD-4354,normalized,email_trimmed_lowercased,customer_email,hania.siddiqui25@gmail.com ,hania.siddiqui25@gmail.com,0.0,
 shopify_or_crm_leads.csv,#NA2811,normalized,email_trimmed_lowercased,customer_email,MISBAH.KHAN53@GMAIL.COM,misbah.khan53@gmail.com,0.0,USD
-shopify_or_crm_leads.csv,LD-4363,normalized,email_trimmed_lowercased,customer_email,bushra.ahmed@gmail.com ,bushra.ahmed@gmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4363,normalized,email_trimmed_lowercased,customer_email,bushra.ahmed@gmail.com ,bushra.ahmed@gmail.com,0.0,
 shopify_or_crm_leads.csv,#NA2833,normalized,email_trimmed_lowercased,customer_email,NOOR.REHMAN@YAHOO.COM,noor.rehman@yahoo.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA2904,normalized,email_trimmed_lowercased,customer_email,BUSHRA.SIDDIQUI@GMAIL.COM,bushra.siddiqui@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA2939,normalized,email_trimmed_lowercased,customer_email,AYESHA.MIRZA@GMAIL.COM,ayesha.mirza@gmail.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-4417,normalized,email_trimmed_lowercased,customer_email,AREEBA.SIDDIQUI@GMAIL.COM,areeba.siddiqui@gmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4417,normalized,email_trimmed_lowercased,customer_email,AREEBA.SIDDIQUI@GMAIL.COM,areeba.siddiqui@gmail.com,0.0,
 shopify_or_crm_leads.csv,#NA3094,normalized,email_trimmed_lowercased,customer_email,maryam.shah@gmail.com ,maryam.shah@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA3110,normalized,email_trimmed_lowercased,customer_email,maryam.qureshi@gmail.com ,maryam.qureshi@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA3201,normalized,email_trimmed_lowercased,customer_email,sana.baig@gmail.com ,sana.baig@gmail.com,0.0,PKR
@@ -1364,8 +1364,8 @@ shopify_or_crm_leads.csv,#NA3304,normalized,email_trimmed_lowercased,customer_em
 shopify_or_crm_leads.csv,#NA3325,normalized,email_trimmed_lowercased,customer_email,Fatima.Khan@Yahoo.Com,fatima.khan@yahoo.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA3347,normalized,email_trimmed_lowercased,customer_email,Hira.Butt@Gmail.Com,hira.butt@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA3512,normalized,email_trimmed_lowercased,customer_email,SANA.FAROOQ87@HOTMAIL.COM,sana.farooq87@hotmail.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-4515,normalized,email_trimmed_lowercased,customer_email,Mehwish.Rehman@Gmail.Com,mehwish.rehman@gmail.com,0.0,nan
-shopify_or_crm_leads.csv,LD-4539,normalized,email_trimmed_lowercased,customer_email,FATIMA.MIRZA98@GMAIL.COM,fatima.mirza98@gmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4515,normalized,email_trimmed_lowercased,customer_email,Mehwish.Rehman@Gmail.Com,mehwish.rehman@gmail.com,0.0,
+shopify_or_crm_leads.csv,LD-4539,normalized,email_trimmed_lowercased,customer_email,FATIMA.MIRZA98@GMAIL.COM,fatima.mirza98@gmail.com,0.0,
 shopify_or_crm_leads.csv,#NA3678,normalized,email_trimmed_lowercased,customer_email,tooba.rehman3@gmail.com ,tooba.rehman3@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA3702,normalized,email_trimmed_lowercased,customer_email,Hania.Iqbal@Gmail.Com,hania.iqbal@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA3712,normalized,email_trimmed_lowercased,customer_email,Hania.Nawaz@Gmail.Com,hania.nawaz@gmail.com,0.0,PKR
@@ -1375,12 +1375,12 @@ shopify_or_crm_leads.csv,#NA3858,normalized,email_trimmed_lowercased,customer_em
 shopify_or_crm_leads.csv,#NA3874,normalized,email_trimmed_lowercased,customer_email,Tooba.Raza78@Icloud.Com,tooba.raza78@icloud.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA3905,normalized,email_trimmed_lowercased,customer_email,Noor.Khan@Gmail.Com,noor.khan@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA3962,normalized,email_trimmed_lowercased,customer_email,TOOBA.MALIK@GMAIL.COM,tooba.malik@gmail.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-4597,normalized,email_trimmed_lowercased,customer_email,Maryam.Mirza@Gmail.Com,maryam.mirza@gmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4597,normalized,email_trimmed_lowercased,customer_email,Maryam.Mirza@Gmail.Com,maryam.mirza@gmail.com,0.0,
 shopify_or_crm_leads.csv,#NA4020,normalized,email_trimmed_lowercased,customer_email,NOOR.JAVED@GMAIL.COM,noor.javed@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4070,normalized,email_trimmed_lowercased,customer_email,amna.raza@gmail.com ,amna.raza@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4086,normalized,email_trimmed_lowercased,customer_email,SOBIA.RAZA95@HOTMAIL.COM,sobia.raza95@hotmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4109,normalized,email_trimmed_lowercased,customer_email,HOOR.JAVED27@GMAIL.COM,hoor.javed27@gmail.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-4640,normalized,email_trimmed_lowercased,customer_email,MEHWISH.NAWAZ@GMAIL.COM,mehwish.nawaz@gmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4640,normalized,email_trimmed_lowercased,customer_email,MEHWISH.NAWAZ@GMAIL.COM,mehwish.nawaz@gmail.com,0.0,
 shopify_or_crm_leads.csv,#NA4195,normalized,email_trimmed_lowercased,customer_email,hania.chaudhry@gmail.com ,hania.chaudhry@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4227,normalized,email_trimmed_lowercased,customer_email,NIMRA.JAVED@GMAIL.COM,nimra.javed@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4228,normalized,email_trimmed_lowercased,customer_email,Misbah.Iqbal@Gmail.Com,misbah.iqbal@gmail.com,0.0,PKR
@@ -1391,21 +1391,21 @@ shopify_or_crm_leads.csv,#NA4309,normalized,email_trimmed_lowercased,customer_em
 shopify_or_crm_leads.csv,#NA4368,normalized,email_trimmed_lowercased,customer_email,TOOBA.MALIK40@GMAIL.COM,tooba.malik40@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4369,normalized,email_trimmed_lowercased,customer_email,uzma.khan@hotmail.com ,uzma.khan@hotmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4372,normalized,email_trimmed_lowercased,customer_email,Sidra.Sheikh@Gmail.Com,sidra.sheikh@gmail.com,0.0,USD
-shopify_or_crm_leads.csv,LD-4712,normalized,email_trimmed_lowercased,customer_email,hania.butt80@hotmail.com ,hania.butt80@hotmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4712,normalized,email_trimmed_lowercased,customer_email,hania.butt80@hotmail.com ,hania.butt80@hotmail.com,0.0,
 shopify_or_crm_leads.csv,#NA4404,normalized,email_trimmed_lowercased,customer_email,laiba.sheikh@hotmail.com ,laiba.sheikh@hotmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4451,normalized,email_trimmed_lowercased,customer_email,SABA.KHAN@YAHOO.COM,saba.khan@yahoo.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4505,normalized,email_trimmed_lowercased,customer_email,Hania.Khan23@Yahoo.Com,hania.khan23@yahoo.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4508,normalized,email_trimmed_lowercased,customer_email,SIDRA.SHEIKH@GMAIL.COM,sidra.sheikh@gmail.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-4740,normalized,email_trimmed_lowercased,customer_email,Iqra.Ahmed@Gmail.Com,iqra.ahmed@gmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4740,normalized,email_trimmed_lowercased,customer_email,Iqra.Ahmed@Gmail.Com,iqra.ahmed@gmail.com,0.0,
 shopify_or_crm_leads.csv,#NA4562,normalized,email_trimmed_lowercased,customer_email,ANUM.BUTT@GMAIL.COM,anum.butt@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4572,normalized,email_trimmed_lowercased,customer_email,SABA.BUTT@GMAIL.COM,saba.butt@gmail.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-4751,normalized,email_trimmed_lowercased,customer_email,mahnoor.javed@gmail.com ,mahnoor.javed@gmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4751,normalized,email_trimmed_lowercased,customer_email,mahnoor.javed@gmail.com ,mahnoor.javed@gmail.com,0.0,
 shopify_or_crm_leads.csv,#NA4603,normalized,email_trimmed_lowercased,customer_email,LAIBA.BAIG@GMAIL.COM,laiba.baig@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4604,normalized,email_trimmed_lowercased,customer_email,anum.malik@yahoo.com ,anum.malik@yahoo.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4611,normalized,email_trimmed_lowercased,customer_email,Ayesha.Ansari@Gmail.Com,ayesha.ansari@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4656,normalized,email_trimmed_lowercased,customer_email,YUMNA.SIDDIQUI@GMAIL.COM,yumna.siddiqui@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4700,normalized,email_trimmed_lowercased,customer_email,RABIA.SIDDIQUI@GMAIL.COM,rabia.siddiqui@gmail.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-4779,normalized,email_trimmed_lowercased,customer_email,saba.baig@icloud.com ,saba.baig@icloud.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4779,normalized,email_trimmed_lowercased,customer_email,saba.baig@icloud.com ,saba.baig@icloud.com,0.0,
 shopify_or_crm_leads.csv,#NA4739,normalized,email_trimmed_lowercased,customer_email,Sobia.Hussain@Gmail.Com,sobia.hussain@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4750,normalized,email_trimmed_lowercased,customer_email,KINZA.ALI@GMAIL.COM,kinza.ali@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA4810,normalized,email_trimmed_lowercased,customer_email,Saba.Rehman62@Icloud.Com,saba.rehman62@icloud.com,0.0,PKR
@@ -1414,7 +1414,7 @@ shopify_or_crm_leads.csv,#NA4934,normalized,email_trimmed_lowercased,customer_em
 shopify_or_crm_leads.csv,#NA4982,normalized,email_trimmed_lowercased,customer_email,kinza.qureshi@gmail.com ,kinza.qureshi@gmail.com,0.0,USD
 shopify_or_crm_leads.csv,#NA5006,normalized,email_trimmed_lowercased,customer_email,komal.siddiqui@gmail.com ,komal.siddiqui@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA5026,normalized,email_trimmed_lowercased,customer_email,ayesha.baig@gmail.com ,ayesha.baig@gmail.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-4833,normalized,email_trimmed_lowercased,customer_email,HANIA.SIDDIQUI@GMAIL.COM,hania.siddiqui@gmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4833,normalized,email_trimmed_lowercased,customer_email,HANIA.SIDDIQUI@GMAIL.COM,hania.siddiqui@gmail.com,0.0,
 shopify_or_crm_leads.csv,#NA5179,normalized,email_trimmed_lowercased,customer_email,komal.shah@yahoo.com ,komal.shah@yahoo.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA5206,normalized,email_trimmed_lowercased,customer_email,Uzma.Siddiqui@Hotmail.Com,uzma.siddiqui@hotmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA5216,normalized,email_trimmed_lowercased,customer_email,kinza.raza@gmail.com ,kinza.raza@gmail.com,0.0,PKR
@@ -1423,8 +1423,8 @@ shopify_or_crm_leads.csv,#NA5255,normalized,email_trimmed_lowercased,customer_em
 shopify_or_crm_leads.csv,#NA5265,normalized,email_trimmed_lowercased,customer_email,AYESHA.SHAH@HOTMAIL.COM,ayesha.shah@hotmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA5284,normalized,email_trimmed_lowercased,customer_email,TOOBA.SHEIKH@GMAIL.COM,tooba.sheikh@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA5286,normalized,email_trimmed_lowercased,customer_email,noor.nawaz@gmail.com ,noor.nawaz@gmail.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-4901,normalized,email_trimmed_lowercased,customer_email,misbah.mirza@hotmail.com ,misbah.mirza@hotmail.com,0.0,nan
-shopify_or_crm_leads.csv,LD-4905,normalized,email_trimmed_lowercased,customer_email,Fatima.Shah@Yahoo.Com,fatima.shah@yahoo.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4901,normalized,email_trimmed_lowercased,customer_email,misbah.mirza@hotmail.com ,misbah.mirza@hotmail.com,0.0,
+shopify_or_crm_leads.csv,LD-4905,normalized,email_trimmed_lowercased,customer_email,Fatima.Shah@Yahoo.Com,fatima.shah@yahoo.com,0.0,
 shopify_or_crm_leads.csv,#NA5418,normalized,email_trimmed_lowercased,customer_email,laiba.ali@outlook.com ,laiba.ali@outlook.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA5420,normalized,email_trimmed_lowercased,customer_email,Ayesha.Malik@Gmail.Com,ayesha.malik@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA5507,normalized,email_trimmed_lowercased,customer_email,AREEBA.SIDDIQUI20@GMAIL.COM,areeba.siddiqui20@gmail.com,0.0,PKR
@@ -1436,18 +1436,18 @@ shopify_or_crm_leads.csv,#NA5656,normalized,email_trimmed_lowercased,customer_em
 shopify_or_crm_leads.csv,#NA5672,normalized,email_trimmed_lowercased,customer_email,AYESHA.SHAH54@GMAIL.COM,ayesha.shah54@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA5696,normalized,email_trimmed_lowercased,customer_email,AMNA.HUSSAIN81@GMAIL.COM,amna.hussain81@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA5701,normalized,email_trimmed_lowercased,customer_email,Uzma.Hussain97@Icloud.Com,uzma.hussain97@icloud.com,0.0,USD
-shopify_or_crm_leads.csv,LD-4982,normalized,email_trimmed_lowercased,customer_email,RABIA.REHMAN@GMAIL.COM,rabia.rehman@gmail.com,0.0,nan
-shopify_or_crm_leads.csv,LD-4985,normalized,email_trimmed_lowercased,customer_email,Hania.Khan23@Yahoo.Com,hania.khan23@yahoo.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4982,normalized,email_trimmed_lowercased,customer_email,RABIA.REHMAN@GMAIL.COM,rabia.rehman@gmail.com,0.0,
+shopify_or_crm_leads.csv,LD-4985,normalized,email_trimmed_lowercased,customer_email,Hania.Khan23@Yahoo.Com,hania.khan23@yahoo.com,0.0,
 shopify_or_crm_leads.csv,#NA5722,normalized,email_trimmed_lowercased,customer_email,sidra.rehman@outlook.com ,sidra.rehman@outlook.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-4992,normalized,email_trimmed_lowercased,customer_email,Maryam.Iqbal@Gmail.Com,maryam.iqbal@gmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-4992,normalized,email_trimmed_lowercased,customer_email,Maryam.Iqbal@Gmail.Com,maryam.iqbal@gmail.com,0.0,
 shopify_or_crm_leads.csv,#NA5805,normalized,email_trimmed_lowercased,customer_email,Komal.Rehman69@Yahoo.Com,komal.rehman69@yahoo.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA5853,normalized,email_trimmed_lowercased,customer_email,Misbah.Farooq@Gmail.Com,misbah.farooq@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA5868,normalized,email_trimmed_lowercased,customer_email,SABA.HUSSAIN@GMAIL.COM,saba.hussain@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA5879,normalized,email_trimmed_lowercased,customer_email,Zara.Ansari@Icloud.Com,zara.ansari@icloud.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA5885,normalized,email_trimmed_lowercased,customer_email,Uzma.Raza@Gmail.Com,uzma.raza@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA5929,normalized,email_trimmed_lowercased,customer_email,Noor.Farooq@Gmail.Com,noor.farooq@gmail.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-5046,normalized,email_trimmed_lowercased,customer_email,ANUM.AHMED@GMAIL.COM,anum.ahmed@gmail.com,0.0,nan
-shopify_or_crm_leads.csv,LD-5069,normalized,email_trimmed_lowercased,customer_email,SIDRA.KHAN15@HOTMAIL.COM,sidra.khan15@hotmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-5046,normalized,email_trimmed_lowercased,customer_email,ANUM.AHMED@GMAIL.COM,anum.ahmed@gmail.com,0.0,
+shopify_or_crm_leads.csv,LD-5069,normalized,email_trimmed_lowercased,customer_email,SIDRA.KHAN15@HOTMAIL.COM,sidra.khan15@hotmail.com,0.0,
 shopify_or_crm_leads.csv,#NA6123,normalized,email_trimmed_lowercased,customer_email,zainab.raza6@gmail.com ,zainab.raza6@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA6192,normalized,email_trimmed_lowercased,customer_email,Rabia.Ansari@Icloud.Com,rabia.ansari@icloud.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA6228,normalized,email_trimmed_lowercased,customer_email,saba.nawaz78@gmail.com ,saba.nawaz78@gmail.com,0.0,USD
@@ -1458,7 +1458,7 @@ shopify_or_crm_leads.csv,#NA6333,normalized,email_trimmed_lowercased,customer_em
 shopify_or_crm_leads.csv,#NA6348,normalized,email_trimmed_lowercased,customer_email,fatima.ahmed44@gmail.com ,fatima.ahmed44@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA6349,normalized,email_trimmed_lowercased,customer_email,SHAZIA.RAZA@GMAIL.COM,shazia.raza@gmail.com,0.0,USD
 shopify_or_crm_leads.csv,#NA6354,normalized,email_trimmed_lowercased,customer_email,areeba.siddiqui@gmail.com ,areeba.siddiqui@gmail.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-5138,normalized,email_trimmed_lowercased,customer_email,HANIA.JAVED@GMAIL.COM,hania.javed@gmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-5138,normalized,email_trimmed_lowercased,customer_email,HANIA.JAVED@GMAIL.COM,hania.javed@gmail.com,0.0,
 shopify_or_crm_leads.csv,#NA6365,normalized,email_trimmed_lowercased,customer_email,yumna.raza83@icloud.com ,yumna.raza83@icloud.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA6376,normalized,email_trimmed_lowercased,customer_email,BUSHRA.BAIG@GMAIL.COM,bushra.baig@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA6408,normalized,email_trimmed_lowercased,customer_email,Yumna.Qureshi@Gmail.Com,yumna.qureshi@gmail.com,0.0,PKR
@@ -1481,7 +1481,7 @@ shopify_or_crm_leads.csv,#NA6910,normalized,email_trimmed_lowercased,customer_em
 shopify_or_crm_leads.csv,#NA6937,normalized,email_trimmed_lowercased,customer_email,Fatima.Khan@Outlook.Com,fatima.khan@outlook.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA7016,normalized,email_trimmed_lowercased,customer_email,SHAZIA.IQBAL@GMAIL.COM,shazia.iqbal@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA7023,normalized,email_trimmed_lowercased,customer_email,mehwish.shah@yahoo.com ,mehwish.shah@yahoo.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-5319,normalized,email_trimmed_lowercased,customer_email,fatima.chaudhry@icloud.com ,fatima.chaudhry@icloud.com,0.0,nan
+shopify_or_crm_leads.csv,LD-5319,normalized,email_trimmed_lowercased,customer_email,fatima.chaudhry@icloud.com ,fatima.chaudhry@icloud.com,0.0,
 shopify_or_crm_leads.csv,#NA7153,normalized,email_trimmed_lowercased,customer_email,areeba.ahmed31@hotmail.com ,areeba.ahmed31@hotmail.com,0.0,USD
 shopify_or_crm_leads.csv,#NA7159,normalized,email_trimmed_lowercased,customer_email,uzma.qureshi5@gmail.com ,uzma.qureshi5@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA7192,normalized,email_trimmed_lowercased,customer_email,IQRA.SHEIKH@GMAIL.COM,iqra.sheikh@gmail.com,0.0,PKR
@@ -1493,7 +1493,7 @@ shopify_or_crm_leads.csv,#NA7356,normalized,email_trimmed_lowercased,customer_em
 shopify_or_crm_leads.csv,#NA7380,normalized,email_trimmed_lowercased,customer_email,Tooba.Qureshi@Gmail.Com,tooba.qureshi@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA7402,normalized,email_trimmed_lowercased,customer_email,Hira.Raza68@Icloud.Com,hira.raza68@icloud.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA7458,normalized,email_trimmed_lowercased,customer_email,Yumna.Javed78@Icloud.Com,yumna.javed78@icloud.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-5413,normalized,email_trimmed_lowercased,customer_email,YUMNA.ANSARI@HOTMAIL.COM,yumna.ansari@hotmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-5413,normalized,email_trimmed_lowercased,customer_email,YUMNA.ANSARI@HOTMAIL.COM,yumna.ansari@hotmail.com,0.0,
 shopify_or_crm_leads.csv,#NA7583,normalized,email_trimmed_lowercased,customer_email,mehwish.nawaz51@gmail.com ,mehwish.nawaz51@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA7621,normalized,email_trimmed_lowercased,customer_email,MARYAM.CHAUDHRY@ICLOUD.COM,maryam.chaudhry@icloud.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA7645,normalized,email_trimmed_lowercased,customer_email,noor.nawaz@gmail.com ,noor.nawaz@gmail.com,0.0,PKR
@@ -1512,52 +1512,52 @@ shopify_or_crm_leads.csv,#NA7993,normalized,email_trimmed_lowercased,customer_em
 shopify_or_crm_leads.csv,#NA8069,normalized,email_trimmed_lowercased,customer_email,YUMNA.SHAH24@GMAIL.COM,yumna.shah24@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA8084,normalized,email_trimmed_lowercased,customer_email,Hoor.Ahmed@Gmail.Com,hoor.ahmed@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA8147,normalized,email_trimmed_lowercased,customer_email,HOOR.REHMAN28@ICLOUD.COM,hoor.rehman28@icloud.com,0.0,PKR
-shopify_or_crm_leads.csv,LD-5560,normalized,email_trimmed_lowercased,customer_email,YUMNA.KHAN53@GMAIL.COM,yumna.khan53@gmail.com,0.0,nan
+shopify_or_crm_leads.csv,LD-5560,normalized,email_trimmed_lowercased,customer_email,YUMNA.KHAN53@GMAIL.COM,yumna.khan53@gmail.com,0.0,
 shopify_or_crm_leads.csv,#NA8283,normalized,email_trimmed_lowercased,customer_email,Fatima.Sheikh@Gmail.Com,fatima.sheikh@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA8288,normalized,email_trimmed_lowercased,customer_email,Hania.Ali50@Gmail.Com,hania.ali50@gmail.com,0.0,PKR
 shopify_or_crm_leads.csv,#NA1022,normalized,city_standardized_titlecase,city,peshawar,Peshawar,0.0,PKR
-shopify_or_crm_leads.csv,LD-4009,normalized,city_standardized_titlecase,city,hyderabad,Hyderabad,0.0,nan
+shopify_or_crm_leads.csv,LD-4009,normalized,city_standardized_titlecase,city,hyderabad,Hyderabad,0.0,
 shopify_or_crm_leads.csv,#NA1054,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA1063,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA1073,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-4019,normalized,city_standardized_titlecase,city,peshawar,Peshawar,0.0,nan
+shopify_or_crm_leads.csv,LD-4019,normalized,city_standardized_titlecase,city,peshawar,Peshawar,0.0,
 shopify_or_crm_leads.csv,#NA1094,normalized,city_standardized_titlecase,city,HYDERABAD,Hyderabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-4020,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,nan
-shopify_or_crm_leads.csv,LD-4021,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,nan
-shopify_or_crm_leads.csv,LD-4027,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,nan
+shopify_or_crm_leads.csv,LD-4020,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,
+shopify_or_crm_leads.csv,LD-4021,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,
+shopify_or_crm_leads.csv,LD-4027,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,
 shopify_or_crm_leads.csv,#NA1125,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4029,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-4029,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA1150,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA1165,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4045,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,nan
+shopify_or_crm_leads.csv,LD-4045,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,
 shopify_or_crm_leads.csv,#NA1183,normalized,city_standardized_titlecase,city,QUETTA,Quetta,0.0,PKR
 shopify_or_crm_leads.csv,#NA1189,normalized,city_standardized_titlecase,city,sargodha,Sargodha,0.0,PKR
 shopify_or_crm_leads.csv,#NA1200,normalized,city_standardized_titlecase,city,BAHAWALPUR,Bahawalpur,0.0,PKR
 shopify_or_crm_leads.csv,#NA1207,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,PKR
 shopify_or_crm_leads.csv,#NA1210,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA1216,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-4053,normalized,city_standardized_titlecase,city,bahawalpur,Bahawalpur,0.0,nan
-shopify_or_crm_leads.csv,LD-4055,normalized,city_standardized_titlecase,city,faisalabad,Faisalabad,0.0,nan
+shopify_or_crm_leads.csv,LD-4053,normalized,city_standardized_titlecase,city,bahawalpur,Bahawalpur,0.0,
+shopify_or_crm_leads.csv,LD-4055,normalized,city_standardized_titlecase,city,faisalabad,Faisalabad,0.0,
 shopify_or_crm_leads.csv,#NA1248,normalized,city_standardized_titlecase,city,QUETTA,Quetta,0.0,PKR
 shopify_or_crm_leads.csv,#NA1251,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4062,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,nan
+shopify_or_crm_leads.csv,LD-4062,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,
 shopify_or_crm_leads.csv,#NA1269,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA1290,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA1298,normalized,city_standardized_titlecase,city,MULTAN,Multan,0.0,PKR
 shopify_or_crm_leads.csv,#NA1304,normalized,city_standardized_titlecase,city,sialkot,Sialkot,0.0,PKR
 shopify_or_crm_leads.csv,#NA1315,normalized,city_standardized_titlecase,city,HYDERABAD,Hyderabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-4079,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-4079,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA1322,normalized,city_standardized_titlecase,city,bahawalpur,Bahawalpur,0.0,PKR
 shopify_or_crm_leads.csv,#NA1326,normalized,city_standardized_titlecase,city,HYDERABAD,Hyderabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA1328,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA1332,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA1339,normalized,city_standardized_titlecase,city,QUETTA,Quetta,0.0,PKR
 shopify_or_crm_leads.csv,#NA1341,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4084,normalized,city_standardized_titlecase,city,QUETTA,Quetta,0.0,nan
+shopify_or_crm_leads.csv,LD-4084,normalized,city_standardized_titlecase,city,QUETTA,Quetta,0.0,
 shopify_or_crm_leads.csv,#NA1364,normalized,city_standardized_titlecase,city,RIYADH,Riyadh,0.0,USD
 shopify_or_crm_leads.csv,#NA1372,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA1385,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4098,normalized,city_standardized_titlecase,city,PESHAWAR,Peshawar,0.0,nan
+shopify_or_crm_leads.csv,LD-4098,normalized,city_standardized_titlecase,city,PESHAWAR,Peshawar,0.0,
 shopify_or_crm_leads.csv,#NA1432,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA1439,normalized,city_standardized_titlecase,city,faisalabad,Faisalabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA1468,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
@@ -1583,8 +1583,8 @@ shopify_or_crm_leads.csv,#NA1652,normalized,city_standardized_titlecase,city,sia
 shopify_or_crm_leads.csv,#NA1655,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA1686,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA1697,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4145,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
-shopify_or_crm_leads.csv,LD-4147,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-4145,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
+shopify_or_crm_leads.csv,LD-4147,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA1734,normalized,city_standardized_titlecase,city,gujranwala,Gujranwala,0.0,PKR
 shopify_or_crm_leads.csv,#NA1785,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA1802,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
@@ -1592,7 +1592,7 @@ shopify_or_crm_leads.csv,#NA1830,normalized,city_standardized_titlecase,city,que
 shopify_or_crm_leads.csv,#NA1834,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA1849,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA1851,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4175,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,nan
+shopify_or_crm_leads.csv,LD-4175,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,
 shopify_or_crm_leads.csv,#NA1871,normalized,city_standardized_titlecase,city,peshawar,Peshawar,0.0,PKR
 shopify_or_crm_leads.csv,#NA1876,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,PKR
 shopify_or_crm_leads.csv,#NA1882,normalized,city_standardized_titlecase,city,FAISALABAD,Faisalabad,0.0,PKR
@@ -1606,11 +1606,11 @@ shopify_or_crm_leads.csv,#NA1948,normalized,city_standardized_titlecase,city,LAH
 shopify_or_crm_leads.csv,#NA1955,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA1987,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA2004,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-4213,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,nan
-shopify_or_crm_leads.csv,LD-4220,normalized,city_standardized_titlecase,city,LONDON,London,0.0,nan
+shopify_or_crm_leads.csv,LD-4213,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,
+shopify_or_crm_leads.csv,LD-4220,normalized,city_standardized_titlecase,city,LONDON,London,0.0,
 shopify_or_crm_leads.csv,#NA2091,normalized,city_standardized_titlecase,city,faisalabad,Faisalabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA2108,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-4230,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,nan
+shopify_or_crm_leads.csv,LD-4230,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,
 shopify_or_crm_leads.csv,#NA2136,normalized,city_standardized_titlecase,city,LONDON,London,0.0,USD
 shopify_or_crm_leads.csv,#NA2142,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA2161,normalized,city_standardized_titlecase,city,SIALKOT,Sialkot,0.0,PKR
@@ -1622,29 +1622,29 @@ shopify_or_crm_leads.csv,#NA2264,normalized,city_standardized_titlecase,city,pes
 shopify_or_crm_leads.csv,#NA2270,normalized,city_standardized_titlecase,city,riyadh,Riyadh,0.0,USD
 shopify_or_crm_leads.csv,#NA2277,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA2316,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4258,normalized,city_standardized_titlecase,city,bahawalpur,Bahawalpur,0.0,nan
-shopify_or_crm_leads.csv,LD-4259,normalized,city_standardized_titlecase,city,bahawalpur,Bahawalpur,0.0,nan
+shopify_or_crm_leads.csv,LD-4258,normalized,city_standardized_titlecase,city,bahawalpur,Bahawalpur,0.0,
+shopify_or_crm_leads.csv,LD-4259,normalized,city_standardized_titlecase,city,bahawalpur,Bahawalpur,0.0,
 shopify_or_crm_leads.csv,#NA2337,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA2353,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-4263,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,nan
+shopify_or_crm_leads.csv,LD-4263,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,
 shopify_or_crm_leads.csv,#NA2363,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA2365,normalized,city_standardized_titlecase,city,dubai,Dubai,0.0,USD
 shopify_or_crm_leads.csv,#NA2366,normalized,city_standardized_titlecase,city,riyadh,Riyadh,0.0,USD
 shopify_or_crm_leads.csv,#NA2407,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA2424,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA2434,normalized,city_standardized_titlecase,city,BAHAWALPUR,Bahawalpur,0.0,PKR
-shopify_or_crm_leads.csv,LD-4297,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-4297,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA2436,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA2459,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA2466,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA2482,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-4309,normalized,city_standardized_titlecase,city,faisalabad,Faisalabad,0.0,nan
+shopify_or_crm_leads.csv,LD-4309,normalized,city_standardized_titlecase,city,faisalabad,Faisalabad,0.0,
 shopify_or_crm_leads.csv,#NA2501,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA2517,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA2520,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA2526,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,PKR
 shopify_or_crm_leads.csv,#NA2557,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4331,normalized,city_standardized_titlecase,city,DUBAI,Dubai,0.0,nan
+shopify_or_crm_leads.csv,LD-4331,normalized,city_standardized_titlecase,city,DUBAI,Dubai,0.0,
 shopify_or_crm_leads.csv,#NA2586,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA2592,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA2600,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
@@ -1666,7 +1666,7 @@ shopify_or_crm_leads.csv,#NA2797,normalized,city_standardized_titlecase,city,lah
 shopify_or_crm_leads.csv,#NA2803,normalized,city_standardized_titlecase,city,FAISALABAD,Faisalabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA2812,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA2821,normalized,city_standardized_titlecase,city,FAISALABAD,Faisalabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-4366,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,nan
+shopify_or_crm_leads.csv,LD-4366,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,
 shopify_or_crm_leads.csv,#NA2835,normalized,city_standardized_titlecase,city,hyderabad,Hyderabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA2837,normalized,city_standardized_titlecase,city,hyderabad,Hyderabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA2857,normalized,city_standardized_titlecase,city,multan,Multan,0.0,PKR
@@ -1682,22 +1682,22 @@ shopify_or_crm_leads.csv,#NA3052,normalized,city_standardized_titlecase,city,LAH
 shopify_or_crm_leads.csv,#NA3055,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA3056,normalized,city_standardized_titlecase,city,peshawar,Peshawar,0.0,PKR
 shopify_or_crm_leads.csv,#NA3076,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-4414,normalized,city_standardized_titlecase,city,BAHAWALPUR,Bahawalpur,0.0,nan
+shopify_or_crm_leads.csv,LD-4414,normalized,city_standardized_titlecase,city,BAHAWALPUR,Bahawalpur,0.0,
 shopify_or_crm_leads.csv,#NA3088,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4417,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-4417,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA3095,normalized,city_standardized_titlecase,city,dubai,Dubai,0.0,USD
 shopify_or_crm_leads.csv,#NA3101,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA3122,normalized,city_standardized_titlecase,city,gujranwala,Gujranwala,0.0,PKR
 shopify_or_crm_leads.csv,#NA3149,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-4439,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-4439,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA3216,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA3228,normalized,city_standardized_titlecase,city,peshawar,Peshawar,0.0,PKR
 shopify_or_crm_leads.csv,#NA3233,normalized,city_standardized_titlecase,city,gujranwala,Gujranwala,0.0,PKR
 shopify_or_crm_leads.csv,#NA3240,normalized,city_standardized_titlecase,city,hyderabad,Hyderabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA3268,normalized,city_standardized_titlecase,city,MULTAN,Multan,0.0,PKR
-shopify_or_crm_leads.csv,LD-4472,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
-shopify_or_crm_leads.csv,LD-4473,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,nan
-shopify_or_crm_leads.csv,LD-4474,normalized,city_standardized_titlecase,city,dubai,Dubai,0.0,nan
+shopify_or_crm_leads.csv,LD-4472,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
+shopify_or_crm_leads.csv,LD-4473,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,
+shopify_or_crm_leads.csv,LD-4474,normalized,city_standardized_titlecase,city,dubai,Dubai,0.0,
 shopify_or_crm_leads.csv,#NA3343,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA3373,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA3376,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
@@ -1712,9 +1712,9 @@ shopify_or_crm_leads.csv,#NA3454,normalized,city_standardized_titlecase,city,mul
 shopify_or_crm_leads.csv,#NA3472,normalized,city_standardized_titlecase,city,faisalabad,Faisalabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA3473,normalized,city_standardized_titlecase,city,MULTAN,Multan,0.0,PKR
 shopify_or_crm_leads.csv,#NA3476,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4504,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,nan
+shopify_or_crm_leads.csv,LD-4504,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,
 shopify_or_crm_leads.csv,#NA3512,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-4515,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,nan
+shopify_or_crm_leads.csv,LD-4515,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,
 shopify_or_crm_leads.csv,#NA3529,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA3542,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA3545,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
@@ -1723,8 +1723,8 @@ shopify_or_crm_leads.csv,#NA3558,normalized,city_standardized_titlecase,city,FAI
 shopify_or_crm_leads.csv,#NA3559,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA3585,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA3601,normalized,city_standardized_titlecase,city,dubai,Dubai,0.0,USD
-shopify_or_crm_leads.csv,LD-4533,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,nan
-shopify_or_crm_leads.csv,LD-4534,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,nan
+shopify_or_crm_leads.csv,LD-4533,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,
+shopify_or_crm_leads.csv,LD-4534,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,
 shopify_or_crm_leads.csv,#NA3628,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA3658,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA3670,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,PKR
@@ -1733,7 +1733,7 @@ shopify_or_crm_leads.csv,#NA3680,normalized,city_standardized_titlecase,city,PES
 shopify_or_crm_leads.csv,#NA3684,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA3691,normalized,city_standardized_titlecase,city,peshawar,Peshawar,0.0,PKR
 shopify_or_crm_leads.csv,#NA3700,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4551,normalized,city_standardized_titlecase,city,hyderabad,Hyderabad,0.0,nan
+shopify_or_crm_leads.csv,LD-4551,normalized,city_standardized_titlecase,city,hyderabad,Hyderabad,0.0,
 shopify_or_crm_leads.csv,#NA3715,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA3718,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA3729,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
@@ -1754,24 +1754,24 @@ shopify_or_crm_leads.csv,#NA3917,normalized,city_standardized_titlecase,city,FAI
 shopify_or_crm_leads.csv,#NA3927,normalized,city_standardized_titlecase,city,MULTAN,Multan,0.0,PKR
 shopify_or_crm_leads.csv,#NA3941,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA3944,normalized,city_standardized_titlecase,city,FAISALABAD,Faisalabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-4605,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,nan
+shopify_or_crm_leads.csv,LD-4605,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,
 shopify_or_crm_leads.csv,#NA4005,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA4012,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4608,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,nan
-shopify_or_crm_leads.csv,LD-4610,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-4608,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,
+shopify_or_crm_leads.csv,LD-4610,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA4030,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA4034,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA4067,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA4077,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-4625,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,nan
+shopify_or_crm_leads.csv,LD-4625,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,
 shopify_or_crm_leads.csv,#NA4083,normalized,city_standardized_titlecase,city,peshawar,Peshawar,0.0,PKR
 shopify_or_crm_leads.csv,#NA4093,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA4094,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA4127,normalized,city_standardized_titlecase,city,sargodha,Sargodha,0.0,PKR
-shopify_or_crm_leads.csv,LD-4635,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,nan
+shopify_or_crm_leads.csv,LD-4635,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,
 shopify_or_crm_leads.csv,#NA4150,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-4646,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
-shopify_or_crm_leads.csv,LD-4653,normalized,city_standardized_titlecase,city,DUBAI,Dubai,0.0,nan
+shopify_or_crm_leads.csv,LD-4646,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
+shopify_or_crm_leads.csv,LD-4653,normalized,city_standardized_titlecase,city,DUBAI,Dubai,0.0,
 shopify_or_crm_leads.csv,#NA4189,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA4206,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA4246,normalized,city_standardized_titlecase,city,BAHAWALPUR,Bahawalpur,0.0,PKR
@@ -1795,20 +1795,20 @@ shopify_or_crm_leads.csv,#NA4491,normalized,city_standardized_titlecase,city,QUE
 shopify_or_crm_leads.csv,#NA4494,normalized,city_standardized_titlecase,city,faisalabad,Faisalabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA4502,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA4506,normalized,city_standardized_titlecase,city,multan,Multan,0.0,PKR
-shopify_or_crm_leads.csv,LD-4735,normalized,city_standardized_titlecase,city,PESHAWAR,Peshawar,0.0,nan
+shopify_or_crm_leads.csv,LD-4735,normalized,city_standardized_titlecase,city,PESHAWAR,Peshawar,0.0,
 shopify_or_crm_leads.csv,#NA4544,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA4556,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4743,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
-shopify_or_crm_leads.csv,LD-4750,normalized,city_standardized_titlecase,city,DUBAI,Dubai,0.0,nan
+shopify_or_crm_leads.csv,LD-4743,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
+shopify_or_crm_leads.csv,LD-4750,normalized,city_standardized_titlecase,city,DUBAI,Dubai,0.0,
 shopify_or_crm_leads.csv,#NA4615,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA4620,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA4636,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4760,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-4760,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA4642,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA4645,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA4659,normalized,city_standardized_titlecase,city,GUJRANWALA,Gujranwala,0.0,PKR
 shopify_or_crm_leads.csv,#NA4661,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-4765,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-4765,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA4679,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA4686,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA4701,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
@@ -1822,40 +1822,40 @@ shopify_or_crm_leads.csv,#NA4816,normalized,city_standardized_titlecase,city,pes
 shopify_or_crm_leads.csv,#NA4834,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA4858,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA4865,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4810,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,nan
+shopify_or_crm_leads.csv,LD-4810,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,
 shopify_or_crm_leads.csv,#NA4893,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA4900,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-4814,normalized,city_standardized_titlecase,city,SARGODHA,Sargodha,0.0,nan
-shopify_or_crm_leads.csv,LD-4815,normalized,city_standardized_titlecase,city,QUETTA,Quetta,0.0,nan
+shopify_or_crm_leads.csv,LD-4814,normalized,city_standardized_titlecase,city,SARGODHA,Sargodha,0.0,
+shopify_or_crm_leads.csv,LD-4815,normalized,city_standardized_titlecase,city,QUETTA,Quetta,0.0,
 shopify_or_crm_leads.csv,#NA4926,normalized,city_standardized_titlecase,city,RAWALPINDI,Rawalpindi,0.0,PKR
 shopify_or_crm_leads.csv,#NA4959,normalized,city_standardized_titlecase,city,PESHAWAR,Peshawar,0.0,PKR
-shopify_or_crm_leads.csv,LD-4822,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-4822,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA4983,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA4990,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4824,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-4824,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA5002,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-4830,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,nan
-shopify_or_crm_leads.csv,LD-4833,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,nan
+shopify_or_crm_leads.csv,LD-4830,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,
+shopify_or_crm_leads.csv,LD-4833,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,
 shopify_or_crm_leads.csv,#NA5047,normalized,city_standardized_titlecase,city,FAISALABAD,Faisalabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA5048,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA5049,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA5069,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA5085,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4850,normalized,city_standardized_titlecase,city,RAWALPINDI,Rawalpindi,0.0,nan
+shopify_or_crm_leads.csv,LD-4850,normalized,city_standardized_titlecase,city,RAWALPINDI,Rawalpindi,0.0,
 shopify_or_crm_leads.csv,#NA5125,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-4860,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-4860,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA5141,normalized,city_standardized_titlecase,city,faisalabad,Faisalabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-4862,normalized,city_standardized_titlecase,city,HYDERABAD,Hyderabad,0.0,nan
-shopify_or_crm_leads.csv,LD-4863,normalized,city_standardized_titlecase,city,HYDERABAD,Hyderabad,0.0,nan
-shopify_or_crm_leads.csv,LD-4865,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,nan
-shopify_or_crm_leads.csv,LD-4869,normalized,city_standardized_titlecase,city,MULTAN,Multan,0.0,nan
+shopify_or_crm_leads.csv,LD-4862,normalized,city_standardized_titlecase,city,HYDERABAD,Hyderabad,0.0,
+shopify_or_crm_leads.csv,LD-4863,normalized,city_standardized_titlecase,city,HYDERABAD,Hyderabad,0.0,
+shopify_or_crm_leads.csv,LD-4865,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,
+shopify_or_crm_leads.csv,LD-4869,normalized,city_standardized_titlecase,city,MULTAN,Multan,0.0,
 shopify_or_crm_leads.csv,#NA5196,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA5220,normalized,city_standardized_titlecase,city,FAISALABAD,Faisalabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA5230,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA5264,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-4887,normalized,city_standardized_titlecase,city,peshawar,Peshawar,0.0,nan
+shopify_or_crm_leads.csv,LD-4887,normalized,city_standardized_titlecase,city,peshawar,Peshawar,0.0,
 shopify_or_crm_leads.csv,#NA5280,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4891,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,nan
+shopify_or_crm_leads.csv,LD-4891,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,
 shopify_or_crm_leads.csv,#NA5310,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA5352,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA5366,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
@@ -1865,35 +1865,35 @@ shopify_or_crm_leads.csv,#NA5425,normalized,city_standardized_titlecase,city,fai
 shopify_or_crm_leads.csv,#NA5432,normalized,city_standardized_titlecase,city,FAISALABAD,Faisalabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA5441,normalized,city_standardized_titlecase,city,multan,Multan,0.0,PKR
 shopify_or_crm_leads.csv,#NA5451,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-4927,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,nan
+shopify_or_crm_leads.csv,LD-4927,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,
 shopify_or_crm_leads.csv,#NA5482,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA5484,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA5487,normalized,city_standardized_titlecase,city,RAWALPINDI,Rawalpindi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4940,normalized,city_standardized_titlecase,city,hyderabad,Hyderabad,0.0,nan
+shopify_or_crm_leads.csv,LD-4940,normalized,city_standardized_titlecase,city,hyderabad,Hyderabad,0.0,
 shopify_or_crm_leads.csv,#NA5504,normalized,city_standardized_titlecase,city,faisalabad,Faisalabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA5506,normalized,city_standardized_titlecase,city,peshawar,Peshawar,0.0,PKR
 shopify_or_crm_leads.csv,#NA5508,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-4942,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-4942,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA5520,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA5532,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4958,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,nan
+shopify_or_crm_leads.csv,LD-4958,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,
 shopify_or_crm_leads.csv,#NA5620,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-4960,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-4960,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA5628,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-4971,normalized,city_standardized_titlecase,city,BAHAWALPUR,Bahawalpur,0.0,nan
+shopify_or_crm_leads.csv,LD-4971,normalized,city_standardized_titlecase,city,BAHAWALPUR,Bahawalpur,0.0,
 shopify_or_crm_leads.csv,#NA5646,normalized,city_standardized_titlecase,city,MULTAN,Multan,0.0,PKR
 shopify_or_crm_leads.csv,#NA5660,normalized,city_standardized_titlecase,city,HYDERABAD,Hyderabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA5665,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA5673,normalized,city_standardized_titlecase,city,MULTAN,Multan,0.0,PKR
 shopify_or_crm_leads.csv,#NA5686,normalized,city_standardized_titlecase,city,GUJRANWALA,Gujranwala,0.0,PKR
 shopify_or_crm_leads.csv,#NA5708,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-4982,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
-shopify_or_crm_leads.csv,LD-4985,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
-shopify_or_crm_leads.csv,LD-4986,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-4982,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
+shopify_or_crm_leads.csv,LD-4985,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
+shopify_or_crm_leads.csv,LD-4986,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA5727,normalized,city_standardized_titlecase,city,gujranwala,Gujranwala,0.0,PKR
 shopify_or_crm_leads.csv,#NA5744,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA5749,normalized,city_standardized_titlecase,city,multan,Multan,0.0,PKR
-shopify_or_crm_leads.csv,LD-4998,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-4998,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA5776,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA5782,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA5790,normalized,city_standardized_titlecase,city,sialkot,Sialkot,0.0,PKR
@@ -1904,7 +1904,7 @@ shopify_or_crm_leads.csv,#NA5836,normalized,city_standardized_titlecase,city,kar
 shopify_or_crm_leads.csv,#NA5857,normalized,city_standardized_titlecase,city,SARGODHA,Sargodha,0.0,PKR
 shopify_or_crm_leads.csv,#NA5866,normalized,city_standardized_titlecase,city,MULTAN,Multan,0.0,PKR
 shopify_or_crm_leads.csv,#NA5867,normalized,city_standardized_titlecase,city,quetta,Quetta,0.0,PKR
-shopify_or_crm_leads.csv,LD-5034,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-5034,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA5878,normalized,city_standardized_titlecase,city,MULTAN,Multan,0.0,PKR
 shopify_or_crm_leads.csv,#NA5892,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA5966,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
@@ -1912,20 +1912,20 @@ shopify_or_crm_leads.csv,#NA5985,normalized,city_standardized_titlecase,city,HYD
 shopify_or_crm_leads.csv,#NA5986,normalized,city_standardized_titlecase,city,hyderabad,Hyderabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA5990,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,PKR
 shopify_or_crm_leads.csv,#NA5993,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-5059,normalized,city_standardized_titlecase,city,PESHAWAR,Peshawar,0.0,nan
+shopify_or_crm_leads.csv,LD-5059,normalized,city_standardized_titlecase,city,PESHAWAR,Peshawar,0.0,
 shopify_or_crm_leads.csv,#NA6013,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-5061,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-5061,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA6049,normalized,city_standardized_titlecase,city,RAWALPINDI,Rawalpindi,0.0,PKR
 shopify_or_crm_leads.csv,#NA6067,normalized,city_standardized_titlecase,city,peshawar,Peshawar,0.0,PKR
 shopify_or_crm_leads.csv,#NA6072,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA6087,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA6090,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA6123,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,PKR
-shopify_or_crm_leads.csv,LD-5087,normalized,city_standardized_titlecase,city,multan,Multan,0.0,nan
+shopify_or_crm_leads.csv,LD-5087,normalized,city_standardized_titlecase,city,multan,Multan,0.0,
 shopify_or_crm_leads.csv,#NA6150,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA6157,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA6158,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,PKR
-shopify_or_crm_leads.csv,LD-5091,normalized,city_standardized_titlecase,city,gujranwala,Gujranwala,0.0,nan
+shopify_or_crm_leads.csv,LD-5091,normalized,city_standardized_titlecase,city,gujranwala,Gujranwala,0.0,
 shopify_or_crm_leads.csv,#NA6162,normalized,city_standardized_titlecase,city,LONDON,London,0.0,USD
 shopify_or_crm_leads.csv,#NA6209,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA6217,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
@@ -1936,9 +1936,9 @@ shopify_or_crm_leads.csv,#NA6233,normalized,city_standardized_titlecase,city,kar
 shopify_or_crm_leads.csv,#NA6251,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA6252,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA6262,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-5119,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,nan
-shopify_or_crm_leads.csv,LD-5122,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,nan
-shopify_or_crm_leads.csv,LD-5130,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-5119,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,
+shopify_or_crm_leads.csv,LD-5122,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,
+shopify_or_crm_leads.csv,LD-5130,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA6354,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA6362,normalized,city_standardized_titlecase,city,RAWALPINDI,Rawalpindi,0.0,PKR
 shopify_or_crm_leads.csv,#NA6388,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
@@ -1946,7 +1946,7 @@ shopify_or_crm_leads.csv,#NA6404,normalized,city_standardized_titlecase,city,kar
 shopify_or_crm_leads.csv,#NA6407,normalized,city_standardized_titlecase,city,TORONTO,Toronto,0.0,USD
 shopify_or_crm_leads.csv,#NA6409,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA6412,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-5156,normalized,city_standardized_titlecase,city,quetta,Quetta,0.0,nan
+shopify_or_crm_leads.csv,LD-5156,normalized,city_standardized_titlecase,city,quetta,Quetta,0.0,
 shopify_or_crm_leads.csv,#NA6443,normalized,city_standardized_titlecase,city,MULTAN,Multan,0.0,PKR
 shopify_or_crm_leads.csv,#NA6452,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA6459,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
@@ -1955,8 +1955,8 @@ shopify_or_crm_leads.csv,#NA6480,normalized,city_standardized_titlecase,city,KAR
 shopify_or_crm_leads.csv,#NA6482,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA6483,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA6502,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-5174,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,nan
-shopify_or_crm_leads.csv,LD-5177,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-5174,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,
+shopify_or_crm_leads.csv,LD-5177,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA6548,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA6549,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA6564,normalized,city_standardized_titlecase,city,MULTAN,Multan,0.0,PKR
@@ -1969,18 +1969,18 @@ shopify_or_crm_leads.csv,#NA6622,normalized,city_standardized_titlecase,city,tor
 shopify_or_crm_leads.csv,#NA6625,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA6626,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA6627,normalized,city_standardized_titlecase,city,HYDERABAD,Hyderabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-5199,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-5199,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA6640,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA6642,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA6646,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-5208,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-5208,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA6679,normalized,city_standardized_titlecase,city,MULTAN,Multan,0.0,PKR
 shopify_or_crm_leads.csv,#NA6692,normalized,city_standardized_titlecase,city,london,London,0.0,USD
 shopify_or_crm_leads.csv,#NA6714,normalized,city_standardized_titlecase,city,SARGODHA,Sargodha,0.0,PKR
-shopify_or_crm_leads.csv,LD-5240,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,nan
+shopify_or_crm_leads.csv,LD-5240,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,
 shopify_or_crm_leads.csv,#NA6775,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA6789,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,PKR
-shopify_or_crm_leads.csv,LD-5248,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-5248,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA6825,normalized,city_standardized_titlecase,city,HYDERABAD,Hyderabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA6856,normalized,city_standardized_titlecase,city,faisalabad,Faisalabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA6865,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,PKR
@@ -1992,7 +1992,7 @@ shopify_or_crm_leads.csv,#NA6912,normalized,city_standardized_titlecase,city,kar
 shopify_or_crm_leads.csv,#NA6924,normalized,city_standardized_titlecase,city,LONDON,London,0.0,USD
 shopify_or_crm_leads.csv,#NA6929,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA6940,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-5281,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,nan
+shopify_or_crm_leads.csv,LD-5281,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,
 shopify_or_crm_leads.csv,#NA6945,normalized,city_standardized_titlecase,city,HYDERABAD,Hyderabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA6962,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA6966,normalized,city_standardized_titlecase,city,hyderabad,Hyderabad,0.0,PKR
@@ -2008,33 +2008,33 @@ shopify_or_crm_leads.csv,#NA7134,normalized,city_standardized_titlecase,city,guj
 shopify_or_crm_leads.csv,#NA7146,normalized,city_standardized_titlecase,city,quetta,Quetta,0.0,PKR
 shopify_or_crm_leads.csv,#NA7150,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA7181,normalized,city_standardized_titlecase,city,hyderabad,Hyderabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-5345,normalized,city_standardized_titlecase,city,multan,Multan,0.0,nan
-shopify_or_crm_leads.csv,LD-5346,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-5345,normalized,city_standardized_titlecase,city,multan,Multan,0.0,
+shopify_or_crm_leads.csv,LD-5346,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA7264,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-5353,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,nan
+shopify_or_crm_leads.csv,LD-5353,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,
 shopify_or_crm_leads.csv,#NA7302,normalized,city_standardized_titlecase,city,faisalabad,Faisalabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA7305,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA7321,normalized,city_standardized_titlecase,city,faisalabad,Faisalabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-5361,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,nan
+shopify_or_crm_leads.csv,LD-5361,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,
 shopify_or_crm_leads.csv,#NA7327,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA7335,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA7356,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA7374,normalized,city_standardized_titlecase,city,FAISALABAD,Faisalabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA7381,normalized,city_standardized_titlecase,city,SIALKOT,Sialkot,0.0,PKR
 shopify_or_crm_leads.csv,#NA7383,normalized,city_standardized_titlecase,city,RAWALPINDI,Rawalpindi,0.0,PKR
-shopify_or_crm_leads.csv,LD-5376,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,nan
-shopify_or_crm_leads.csv,LD-5379,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,nan
-shopify_or_crm_leads.csv,LD-5381,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-5376,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,
+shopify_or_crm_leads.csv,LD-5379,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,
+shopify_or_crm_leads.csv,LD-5381,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA7414,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-5383,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-5383,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA7448,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA7457,normalized,city_standardized_titlecase,city,MULTAN,Multan,0.0,PKR
 shopify_or_crm_leads.csv,#NA7462,normalized,city_standardized_titlecase,city,rawalpindi,Rawalpindi,0.0,PKR
 shopify_or_crm_leads.csv,#NA7476,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA7478,normalized,city_standardized_titlecase,city,QUETTA,Quetta,0.0,PKR
-shopify_or_crm_leads.csv,LD-5397,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-5397,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA7502,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-5404,normalized,city_standardized_titlecase,city,SIALKOT,Sialkot,0.0,nan
+shopify_or_crm_leads.csv,LD-5404,normalized,city_standardized_titlecase,city,SIALKOT,Sialkot,0.0,
 shopify_or_crm_leads.csv,#NA7529,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA7537,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA7558,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
@@ -2042,17 +2042,17 @@ shopify_or_crm_leads.csv,#NA7559,normalized,city_standardized_titlecase,city,LAH
 shopify_or_crm_leads.csv,#NA7567,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA7576,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA7618,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-5426,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-5426,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA7627,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA7665,normalized,city_standardized_titlecase,city,HYDERABAD,Hyderabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA7669,normalized,city_standardized_titlecase,city,MULTAN,Multan,0.0,PKR
 shopify_or_crm_leads.csv,#NA7677,normalized,city_standardized_titlecase,city,bahawalpur,Bahawalpur,0.0,PKR
-shopify_or_crm_leads.csv,LD-5460,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-5460,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA7724,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA7735,normalized,city_standardized_titlecase,city,quetta,Quetta,0.0,PKR
 shopify_or_crm_leads.csv,#NA7753,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA7762,normalized,city_standardized_titlecase,city,FAISALABAD,Faisalabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-5471,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-5471,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA7773,normalized,city_standardized_titlecase,city,HYDERABAD,Hyderabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA7785,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA7794,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
@@ -2062,23 +2062,23 @@ shopify_or_crm_leads.csv,#NA7854,normalized,city_standardized_titlecase,city,GUJ
 shopify_or_crm_leads.csv,#NA7863,normalized,city_standardized_titlecase,city,multan,Multan,0.0,PKR
 shopify_or_crm_leads.csv,#NA7897,normalized,city_standardized_titlecase,city,PESHAWAR,Peshawar,0.0,PKR
 shopify_or_crm_leads.csv,#NA7902,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-5498,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,nan
+shopify_or_crm_leads.csv,LD-5498,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,
 shopify_or_crm_leads.csv,#NA7917,normalized,city_standardized_titlecase,city,RAWALPINDI,Rawalpindi,0.0,PKR
 shopify_or_crm_leads.csv,#NA7944,normalized,city_standardized_titlecase,city,RIYADH,Riyadh,0.0,USD
 shopify_or_crm_leads.csv,#NA7945,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
-shopify_or_crm_leads.csv,LD-5510,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,nan
+shopify_or_crm_leads.csv,LD-5510,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,
 shopify_or_crm_leads.csv,#NA7974,normalized,city_standardized_titlecase,city,LONDON,London,0.0,USD
 shopify_or_crm_leads.csv,#NA8026,normalized,city_standardized_titlecase,city,peshawar,Peshawar,0.0,PKR
 shopify_or_crm_leads.csv,#NA8033,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA8071,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,PKR
-shopify_or_crm_leads.csv,LD-5533,normalized,city_standardized_titlecase,city,HYDERABAD,Hyderabad,0.0,nan
+shopify_or_crm_leads.csv,LD-5533,normalized,city_standardized_titlecase,city,HYDERABAD,Hyderabad,0.0,
 shopify_or_crm_leads.csv,#NA8092,normalized,city_standardized_titlecase,city,karachi,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA8107,normalized,city_standardized_titlecase,city,islamabad,Islamabad,0.0,PKR
-shopify_or_crm_leads.csv,LD-5537,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,nan
+shopify_or_crm_leads.csv,LD-5537,normalized,city_standardized_titlecase,city,lahore,Lahore,0.0,
 shopify_or_crm_leads.csv,#NA8128,normalized,city_standardized_titlecase,city,LAHORE,Lahore,0.0,PKR
 shopify_or_crm_leads.csv,#NA8141,normalized,city_standardized_titlecase,city,houston,Houston,0.0,USD
 shopify_or_crm_leads.csv,#NA8150,normalized,city_standardized_titlecase,city,DUBAI,Dubai,0.0,USD
-shopify_or_crm_leads.csv,LD-5556,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,nan
+shopify_or_crm_leads.csv,LD-5556,normalized,city_standardized_titlecase,city,ISLAMABAD,Islamabad,0.0,
 shopify_or_crm_leads.csv,#NA8238,normalized,city_standardized_titlecase,city,KARACHI,Karachi,0.0,PKR
 shopify_or_crm_leads.csv,#NA8251,normalized,city_standardized_titlecase,city,HYDERABAD,Hyderabad,0.0,PKR
 shopify_or_crm_leads.csv,#NA8257,normalized,city_standardized_titlecase,city,SARGODHA,Sargodha,0.0,PKR

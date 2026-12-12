@@ -20,7 +20,7 @@ from urllib.parse import parse_qs
 import numpy as np
 import pandas as pd
 
-# Allow running both as a script (`python output/etl_pipeline.py`) and as a module.
+# Allow running both as a script (`python scripts/etl_pipeline.py`) and as a module.
 SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
@@ -293,10 +293,10 @@ def parse_mixed_dates(
 
 
 def inspect_raw_file(path: Path, name: str, date_col: str) -> pd.DataFrame:
-    """Step 0: Load raw CSV as strings + inferred types and log inspection summary."""
+    """Load raw CSV as strings and inferred types, then log inspection summary."""
     df_raw = pd.read_csv(path, dtype=str, keep_default_na=False)
     df_typed = pd.read_csv(path)
-    LOGGER.info("=== STEP 0 INSPECT: %s ===", name)
+    LOGGER.info("=== INSPECT RAW SOURCE: %s ===", name)
     LOGGER.info("Shape: %s", df_typed.shape)
     LOGGER.info("Columns & dtypes: %s", {c: str(df_typed[c].dtype) for c in df_typed.columns})
     LOGGER.info("Null counts: %s", {c: int(df_typed[c].isna().sum()) for c in df_typed.columns})
@@ -330,7 +330,7 @@ def clean_google_ads(
     df_raw: pd.DataFrame,
     log_entries: List[Dict[str, Any]],
 ) -> Tuple[pd.DataFrame, Dict[str, Any], int]:
-    """Clean Google Ads daily campaign export according to Step 1 rules."""
+    """Clean and normalize Google Ads daily campaign export."""
     df = df_raw.copy()
     df.columns = [normalize_col_name(c) for c in df.columns]
     raw_count = len(df)
@@ -856,7 +856,7 @@ def clean_shopify_crm(
                 "old_value": raw_email.loc[idx],
                 "new_value": clean_email.loc[idx],
                 "impact_amount": 0.0,
-                "currency": str(df.loc[idx, "currency"] or ""),
+                "currency": "" if pd.isna(df.loc[idx, "currency"]) else str(df.loc[idx, "currency"]),
             }
         )
     df["customer_email"] = clean_email
@@ -875,7 +875,7 @@ def clean_shopify_crm(
                 "old_value": raw_city.loc[idx],
                 "new_value": clean_city.loc[idx],
                 "impact_amount": 0.0,
-                "currency": str(df.loc[idx, "currency"] or ""),
+                "currency": "" if pd.isna(df.loc[idx, "currency"]) else str(df.loc[idx, "currency"]),
             }
         )
     df["city"] = clean_city
@@ -929,7 +929,7 @@ def clean_shopify_crm(
                 for drop_i in grp.index[1:]:
                     keep_mask.loc[drop_i] = False
                     add_removal("exact_duplicate_record_id")
-                    curr = str(df.loc[drop_i, "currency"] or "")
+                    curr = "" if pd.isna(df.loc[drop_i, "currency"]) else str(df.loc[drop_i, "currency"])
                     amt = float(df.loc[drop_i, "total_price_num"]) if pd.notna(df.loc[drop_i, "total_price_num"]) else 0.0
                     if curr:
                         exact_dup_rev_by_curr[curr] = exact_dup_rev_by_curr.get(curr, 0.0) + amt
@@ -952,7 +952,7 @@ def clean_shopify_crm(
                 for drop_i in grp.index:
                     keep_mask.loc[drop_i] = False
                     add_removal("conflicting_duplicate_record_id")
-                    curr = str(df.loc[drop_i, "currency"] or "")
+                    curr = "" if pd.isna(df.loc[drop_i, "currency"]) else str(df.loc[drop_i, "currency"])
                     amt = float(df.loc[drop_i, "total_price_num"]) if pd.notna(df.loc[drop_i, "total_price_num"]) else 0.0
                     if curr:
                         conflicting_dup_rev_by_curr[curr] = conflicting_dup_rev_by_curr.get(curr, 0.0) + amt
@@ -981,7 +981,7 @@ def clean_shopify_crm(
 
     for idx, row in df[keep_mask].iterrows():
         rid = row["record_id"]
-        curr = str(row["currency"] or "")
+        curr = "" if pd.isna(row["currency"]) else str(row["currency"])
         tp = row["total_price_num"]
 
         if pd.isna(row["date"]) or row["date"] is None:
@@ -1553,12 +1553,12 @@ def run_pipeline(
     output_dir.mkdir(parents=True, exist_ok=True)
     log_entries: List[Dict[str, Any]] = []
 
-    # Step 0: Inspect raw files
+    # Inspect raw source files
     g_raw = inspect_raw_file(google_ads_path, "google_ads_export.csv", "Day")
     m_raw = inspect_raw_file(meta_ads_path, "meta_ads_export.csv", "Reporting starts")
     s_raw = inspect_raw_file(shopify_crm_path, "shopify_or_crm_leads.csv", "created_at")
 
-    # Step 1: Clean each source
+    # Clean and standardize each source
     g_clean, g_stats, g_id_collisions = clean_google_ads(g_raw, log_entries)
     m_adset_clean, m_camp_clean, m_stats = clean_meta_ads(m_raw, log_entries)
 
@@ -1567,7 +1567,7 @@ def run_pipeline(
     )
     orders_clean, leads_clean, s_stats = clean_shopify_crm(s_raw, valid_ad_campaigns, log_entries)
 
-    # Step 2: Reconcile and join
+    # Attribute, join, and build reconciliation bridges
     reconciled_df = build_reconciled_table(
         google_clean=g_clean,
         meta_campaign_clean=m_camp_clean,
@@ -1584,7 +1584,7 @@ def run_pipeline(
         orders_clean=orders_clean,
     )
 
-    # Step 3: Automated QA checks
+    # Run automated QA assertions
     excluded_null_summary = {
         "google_null_spend": g_stats["null_spend_count"],
         "meta_null_spend": m_stats["null_spend_count"],
@@ -1614,7 +1614,7 @@ def run_pipeline(
         tolerance=0.01,
     )
 
-    # Step 4: Before vs After table
+    # Compute raw vs. clean comparison table
     ba_df = build_before_after_table(
         google_raw=g_raw,
         meta_raw=m_raw,
@@ -1623,7 +1623,7 @@ def run_pipeline(
         usd_to_pkr=usd_to_pkr,
     )
 
-    # Step 5: Write deliverables deterministically (idempotent)
+    # Write output artifacts deterministically (idempotent)
     reconciled_path = output_dir / "cleaned_reconciled_output.csv"
     ba_csv_path = output_dir / "before_after_quality_table.csv"
     ba_md_path = output_dir / "before_after_quality_table.md"
@@ -1679,7 +1679,7 @@ def run_pipeline(
 
 def run_sample_verification_test() -> None:
     """Run the pipeline on a small synthetic dataset with known ground-truth answers."""
-    LOGGER.info("=== STEP 6: RUNNING SYNTHETIC SAMPLE VERIFICATION TEST ===")
+    LOGGER.info("=== RUNNING SYNTHETIC SAMPLE VERIFICATION TEST ===")
     with tempfile.TemporaryDirectory() as tmpdir:
         tmp = Path(tmpdir)
         g_path = tmp / "google_ads_export.csv"

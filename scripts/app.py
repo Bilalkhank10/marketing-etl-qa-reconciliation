@@ -307,7 +307,7 @@ def render_dashboard() -> None:
     data = load_verified_data(DATA_DIR)
     qa_df: pd.DataFrame = data["qa"]
 
-    # Step 0 Gate Check
+    # QA Gate Check
     failed_checks = qa_df[qa_df["status"] == "FAIL"]
     if not failed_checks.empty:
         st.error("Gate check failed: required data reconciliation checks did not pass. Resolve QA failures before viewing metrics.")

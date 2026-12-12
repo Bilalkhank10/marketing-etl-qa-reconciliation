@@ -6,7 +6,7 @@ Repeatable pandas ETL pipeline that ingests messy Q1 2025 exports from Google Ad
 
 ## Deliverables
 
-- `etl_pipeline.py`: End-to-end runnable CLI pipeline (`pandas`) with Step 0 inspection, Step 1 cleaning, Step 2 attribution & reconciliation, Step 3 QA execution, Step 4 Before/After comparison, and Step 6 synthetic sample test (`--run-sample-test`).
+- `etl_pipeline.py`: End-to-end runnable CLI pipeline (`pandas`) with raw source inspection, deterministic cleaning, attribution and reconciliation, automated QA checks, Before/After comparison, and a synthetic sample verification test (`--run-sample-test`).
 - `qa_checks.py`: Modular QA checks returning structured `PASS` / `WARN` / `FAIL` results.
 - `cleaned_reconciled_output.csv`: Daily campaign-level reconciled dataset (`(date, platform, campaign_key)` grain) with separate `PKR` and `USD` columns plus explicit FX-normalized `*_pkr_equiv` columns.
 - `before_after_quality_table.csv` & `before_after_quality_table.md`: Naive (Raw) vs Clean metrics by platform and blended total.

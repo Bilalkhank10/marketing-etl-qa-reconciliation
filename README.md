@@ -1,6 +1,6 @@
 # Automated Marketing ETL, QA Reconciliation & Executive Dashboard
 
-> **Portfolio Demonstration using Synthetic/Public Data** — All brand names (*Noor Atelier*), ad accounts, and transaction exports in this repository are synthetic data created to demonstrate production-grade marketing analytics, automated data QA, and executive reporting workflows.
+> **Portfolio Demonstration using Synthetic/Public Data** — All brand names (*Noor Atelier*), ad accounts, and transaction exports in this repository are synthetic data created to demonstrate repeatable marketing analytics, automated data QA, and executive reporting workflows.
 
 ## Executive Dashboard Preview
 
