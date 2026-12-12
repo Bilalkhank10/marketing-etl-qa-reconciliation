@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>5-Day Paid Pilot — Automated Reporting &amp; KPI Reconciliation</title>
+<style>
+  @page {
+    size: letter;
+    margin: 0;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #060911;
+    color: #F8FAFC;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .tabular { font-variant-numeric: tabular-nums; }
+  .page {
+    width: 8.5in;
+    height: 11in;
+    padding: 0.44in 0.50in 0.38in;
+    overflow: hidden;
+    background:
+      radial-gradient(520px circle at 6% 4%, rgba(13, 148, 136, 0.24), transparent 58%),
+      radial-gradient(560px circle at 96% 24%, rgba(30, 58, 138, 0.28), transparent 60%),
+      radial-gradient(460px circle at 42% 96%, rgba(217, 119, 6, 0.14), transparent 58%),
+      #060911;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .glass {
+    background: rgba(255, 255, 255, 0.055);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 14px 32px -14px rgba(0, 0, 0, 0.65);
+    border-radius: 16px;
+  }
+  .top-strip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .kicker {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #2DD4BF;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .dot {
+    width: 7px; height: 7px; border-radius: 50%;
+    background: #2DD4BF; box-shadow: 0 0 8px #2DD4BF;
+  }
+  .compliance-badge {
+    padding: 4px 11px;
+    border-radius: 999px;
+    background: rgba(20, 184, 166, 0.14);
+    border: 1px solid rgba(45, 212, 191, 0.34);
+    color: #5EEAD4;
+    font-size: 10px;
+    font-weight: 650;
+  }
+
+  /* Offer Hero */
+  .hero {
+    padding: 18px 20px;
+    border-left: 4px solid #14B8A6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+  .hero h1 {
+    margin: 0 0 5px;
+    font-size: 22px;
+    line-height: 1.18;
+    font-weight: 760;
+    letter-spacing: -0.02em;
+  }
+  .hero p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.45;
+    color: #CBD5E1;
+    max-width: 4.9in;
+  }
+  .price-box {
+    text-align: right;
+    padding: 11px 15px;
+    border-radius: 14px;
+    background: rgba(20, 184, 166, 0.14);
+    border: 1px solid rgba(45, 212, 191, 0.35);
+    flex-shrink: 0;
+  }
+  .price-main {
+    font-size: 22px;
+    font-weight: 800;
+    color: #2DD4BF;
+    line-height: 1.1;
+  }
+  .price-sub {
+    font-size: 10px;
+    color: #E2E8F0;
+    margin-top: 3px;
+    line-height: 1.3;
+  }
+
+  /* Proof Bar */
+  .proof-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+  }
+  .proof-card {
+    padding: 11px 12px;
+  }
+  .proof-lbl {
+    font-size: 9.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #94A3B8;
+  }
+  .proof-val {
+    font-size: 16.5px;
+    font-weight: 760;
+    margin: 4px 0 2px;
+    color: #F8FAFC;
+  }
+  .proof-note {
+    font-size: 10px;
+    color: #CBD5E1;
+  }
+
+  /* Scope Grid */
+  .scope-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 12px;
+  }
+  .panel {
+    padding: 15px 17px;
+  }
+  .panel h2 {
+    margin: 0 0 9px;
+    font-size: 13.5px;
+    font-weight: 740;
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .tag-inc { color: #2DD4BF; }
+  .tag-exc { color: #FB923C; }
+  .tag-sec { color: #A5B4FC; }
+  .list-clean {
+    margin: 0;
+    padding-left: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6.5px;
+    font-size: 11.4px;
+    line-height: 1.42;
+    color: #E2E8F0;
+  }
+  .list-clean strong { color: #F8FAFC; }
+
+  /* Security + Process */
+  .sec-box {
+    padding: 13px 17px;
+    border-left: 3px solid #818CF8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+  }
+  .sec-items {
+    display: flex;
+    gap: 14px;
+    font-size: 11px;
+    color: #CBD5E1;
+  }
+  .sec-pill {
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: rgba(99, 102, 241, 0.16);
+    border: 1px solid rgba(129, 140, 248, 0.30);
+    color: #C7D2FE;
+    font-weight: 650;
+    white-space: nowrap;
+  }
+
+  .process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+  .proc-card {
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .proc-step {
+    font-size: 10px;
+    font-weight: 750;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #2DD4BF;
+  }
+  .proc-title {
+    font-size: 13px;
+    font-weight: 720;
+    color: #F8FAFC;
+  }
+  .proc-desc {
+    font-size: 11px;
+    line-height: 1.4;
+    color: #CBD5E1;
+  }
+
+  .cta-bar {
+    padding: 13px 18px;
+    background: linear-gradient(135deg, rgba(20, 184, 166, 0.16), rgba(99, 102, 241, 0.14));
+    border: 1px solid rgba(45, 212, 191, 0.36);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+  }
+  .cta-btn {
+    padding: 9px 16px;
+    border-radius: 999px;
+    background: #14B8A6;
+    color: #042F2E;
+    font-size: 12px;
+    font-weight: 760;
+    white-space: nowrap;
+  }
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    color: #94A3B8;
+    border-top: 1px solid rgba(255, 255, 255, 0.10);
+    padding-top: 8px;
+  }
+</style>
+</head>
+<body>
+  <main class="page">
+    <div class="top-strip">
+      <div class="kicker"><span class="dot"></span> Service Offer &bull; 5-Day Paid Pilot</div>
+      <div class="compliance-badge">Portfolio Demonstration using Synthetic/Public Data</div>
+    </div>
+
+    <!-- OFFER HERO -->
+    <section class="glass hero">
+      <div>
+        <h1>Automated Reporting &amp; KPI Reconciliation</h1>
+        <p>
+          Turn messy ad &amp; store CSVs into reconciled, boardroom-ready truth in 5 business days—complete with automated QA checks, discrepancy audit logs, and a clean one-page dashboard.
+        </p>
+      </div>
+      <div class="price-box tabular">
+        <div class="price-main">$350 &ndash; $500</div>
+        <div class="price-sub">Fixed 5-Day Pilot (100% or 50/50 upfront)<br><strong>100% creditable</strong> toward a $1,200&ndash;$2,500 build<br>within 14&ndash;30 days</div>
+      </div>
+    </section>
+
+    <!-- PROOF FROM CASE STUDY -->
+    <section class="proof-grid tabular">
+      <div class="glass proof-card">
+        <div class="proof-lbl">Duplicate Spend Caught</div>
+        <div class="proof-val" style="color:#2DD4BF;">PKR 888,559</div>
+        <div class="proof-note">136 duplicate Meta rows removed</div>
+      </div>
+      <div class="glass proof-card">
+        <div class="proof-lbl">Refunds Netted</div>
+        <div class="proof-val" style="color:#FB923C;">PKR 2,652,683</div>
+        <div class="proof-note">675 refunded orders isolated</div>
+      </div>
+      <div class="glass proof-card">
+        <div class="proof-lbl">Automated QA Gates</div>
+        <div class="proof-val" style="color:#A5B4FC;">5 Core Checks</div>
+        <div class="proof-note">Row, dup, null, date &amp; bridge</div>
+      </div>
+      <div class="glass proof-card">
+        <div class="proof-lbl">Tie-Out Variance</div>
+        <div class="proof-val" style="color:#2DD4BF;">0.00 Error</div>
+        <div class="proof-note">Verified across PKR &amp; USD</div>
+      </div>
+    </section>
+
+    <!-- INCLUDED VS EXCLUDED -->
+    <section class="scope-grid">
+      <div class="glass panel">
+        <h2><span class="tag-inc">&#10003;</span> What&rsquo;s Included in the 5-Day Pilot</h2>
+        <ul class="list-clean">
+          <li><strong>1 Client Account / Core Workflow:</strong> Focused end-to-end reconciliation on your highest-friction report.</li>
+          <li><strong>Up to 3 CSV / XLSX Exports:</strong> e.g., Meta Ads, Google Ads, and Shopify / Stripe / CRM exports.</li>
+          <li><strong>5&ndash;8 Agreed Executive KPIs:</strong> Blended ROAS, True CPA, Net Revenue, Spend, and Channel/Weekly breakdowns.</li>
+          <li><strong>Automated Discrepancy &amp; QA Log:</strong> Row-level audit trail + 5 automated PASS/WARN/FAIL quality checks.</li>
+          <li><strong>Reusable Python / SQL Script:</strong> Clean, documented, repeatable code you own after delivery.</li>
+          <li><strong>1 Clean Executive Dashboard:</strong> Interactive one-page KPI dashboard + static snapshot &amp; metric dictionary.</li>
+          <li><strong>3&ndash;5 Min Loom Handover:</strong> Plain-English walkthrough of findings, caveats, and how to refresh.</li>
+        </ul>
+      </div>
+
+      <div class="glass panel">
+        <h2><span class="tag-exc">&#10005;</span> Clear Scope Boundaries (Excluded)</h2>
+        <ul class="list-clean">
+          <li><strong>No Live API Engineering:</strong> Pilot uses static CSV/XLSX exports (API pipelines belong in the full build).</li>
+          <li><strong>No Unlimited Revisions:</strong> Includes <strong>1&ndash;2 focused revision rounds</strong> against the agreed KPI scope.</li>
+          <li><strong>No Sales or ROAS Guarantees:</strong> We guarantee accurate, reconciled numbers—never ad performance outcomes.</li>
+          <li><strong>No Multi-Account Rollouts:</strong> Additional brands or warehouses are scoped cleanly into the full build.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- DATA SECURITY PROMISE -->
+    <section class="glass sec-box">
+      <div>
+        <div style="font-size:12.5px; font-weight:740; color:#F8FAFC; margin-bottom:2px;"><span class="tag-sec">&#128274;</span> Data Security &amp; Confidentiality Promise</div>
+        <div style="font-size:11px; color:#CBD5E1;">Client trust comes first—strict governance on every pilot engagement.</div>
+      </div>
+      <div class="sec-items">
+        <span class="sec-pill">Mutual NDA</span>
+        <span class="sec-pill">Read-Only Access</span>
+        <span class="sec-pill">Cloud-Only (No Local Storage)</span>
+      </div>
+    </section>
+
+    <!-- 3-STEP ASYNC PROCESS -->
+    <section>
+      <div style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.07em; color:#94A3B8; margin-bottom:7px;">3-Step Async Delivery Process (Zero Unnecessary Meetings)</div>
+      <div class="process-grid">
+        <div class="glass proc-card">
+          <div class="proc-step">Step 1 &bull; Day 0</div>
+          <div class="proc-title">5-Question Async Discovery</div>
+          <div class="proc-desc">Confirm your 5&ndash;8 KPIs, reporting timezone, currency rules, and upload up to 3 sample exports under NDA.</div>
+        </div>
+        <div class="glass proc-card">
+          <div class="proc-step">Step 2 &bull; Days 1&ndash;4</div>
+          <div class="proc-title">5-Day Build &amp; QA Sprint</div>
+          <div class="proc-desc">Build the repeatable cleaning script, run the 5 automated QA gates, reconcile bridges, and design the dashboard.</div>
+        </div>
+        <div class="glass proc-card">
+          <div class="proc-step">Step 3 &bull; Day 5</div>
+          <div class="proc-title">Loom Handover &amp; Credit</div>
+          <div class="proc-desc">Receive your scripts, dashboard, QA log, and 3&ndash;5 min Loom walkthrough—plus 100% pilot fee credit toward a full build.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FOOTER -->
+    <section class="glass cta-bar">
+      <div>
+        <div style="font-size:13.5px; font-weight:740; color:#F8FAFC;">Ready to audit your Monday numbers in 5 days?</div>
+        <div style="font-size:11.2px; color:#CBD5E1;">Reply with &ldquo;Pilot&rdquo; to receive the 5-question async onboarding form and NDA.</div>
+      </div>
+      <div class="cta-btn">Start 5-Day Pilot ($350&ndash;$500)</div>
+    </section>
+
+    <div class="footer">
+      <span>Portfolio Demonstration using Synthetic/Public Data &bull; Reference Case: Noor Atelier Q1 2025</span>
+      <span>1-Page Service Deck</span>
+    </div>
+  </main>
+</body>
+</html>

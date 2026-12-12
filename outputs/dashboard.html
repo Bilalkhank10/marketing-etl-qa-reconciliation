@@ -1,0 +1,2048 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noor Atelier — Q1 2025 Marketing Performance</title>
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS & LIQUID GLASS SYSTEM
+       ========================================================================== */
+    :root {
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Segoe UI", Roboto, sans-serif;
+      --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-snappy: cubic-bezier(0.2, 0.9, 0.3, 1);
+
+      /* Accent Palette */
+      --teal-500: #14B8A6;
+      --teal-400: #2DD4BF;
+      --teal-600: #0D9488;
+      --teal-glow: rgba(20, 184, 166, 0.38);
+
+      --slate-400: #94A3B8;
+      --indigo-400: #818CF8;
+      --indigo-500: #6366F1;
+      --indigo-glow: rgba(99, 102, 241, 0.34);
+
+      --amber-400: #FBBF24;
+      --amber-500: #F59E0B;
+      --coral-400: #FB923C;
+      --coral-500: #F97316;
+      --amber-glow: rgba(249, 115, 22, 0.42);
+
+      --emerald-400: #34D399;
+      --emerald-500: #10B981;
+
+      /* Dark Liquid Glass (Default) */
+      --bg-canvas: #060911;
+      --text-primary: #F8FAFC;
+      --text-secondary: #CBD5E1;
+      --text-muted: #94A3B8;
+
+      --glass-bg: rgba(255, 255, 255, 0.055);
+      --glass-bg-hover: rgba(255, 255, 255, 0.085);
+      --glass-bg-elevated: rgba(15, 23, 42, 0.72);
+      --glass-border: rgba(255, 255, 255, 0.12);
+      --glass-border-strong: rgba(255, 255, 255, 0.22);
+      --glass-rim: inset 0 1px 0 0 rgba(255, 255, 255, 0.24), inset 1px 0 0 0 rgba(255, 255, 255, 0.10);
+      --glass-shadow: 0 20px 44px -16px rgba(0, 0, 0, 0.62), 0 4px 14px -4px rgba(0, 0, 0, 0.36);
+      --glass-shadow-hover: 0 26px 56px -16px rgba(0, 0, 0, 0.72), 0 8px 20px -6px rgba(0, 0, 0, 0.44);
+
+      --pill-bg: rgba(255, 255, 255, 0.07);
+      --pill-active-bg: rgba(255, 255, 255, 0.16);
+      --pill-active-border: rgba(255, 255, 255, 0.28);
+
+      --row-hover: rgba(255, 255, 255, 0.06);
+      --row-selected: rgba(20, 184, 166, 0.14);
+      --divider: rgba(255, 255, 255, 0.09);
+      --grid-line: rgba(255, 255, 255, 0.08);
+
+      --sheen-color: rgba(255, 255, 255, 0.11);
+      --orb-opacity: 0.28;
+
+      --bar-spend-start: #64748B;
+      --bar-spend-end: #94A3B8;
+      --bar-rev-start: #0D9488;
+      --bar-rev-end: #2DD4BF;
+      --roas-stroke: #FB923C;
+    }
+
+    [data-theme="light"] {
+      --bg-canvas: #EEF2F6;
+      --text-primary: #0F172A;
+      --text-secondary: #334155;
+      --text-muted: #475569;
+
+      --glass-bg: rgba(255, 255, 255, 0.62);
+      --glass-bg-hover: rgba(255, 255, 255, 0.78);
+      --glass-bg-elevated: rgba(255, 255, 255, 0.88);
+      --glass-border: rgba(15, 23, 42, 0.10);
+      --glass-border-strong: rgba(15, 23, 42, 0.18);
+      --glass-rim: inset 0 1px 0 0 rgba(255, 255, 255, 0.92), inset 1px 0 0 0 rgba(255, 255, 255, 0.65);
+      --glass-shadow: 0 18px 40px -16px rgba(15, 23, 42, 0.12), 0 4px 12px -4px rgba(15, 23, 42, 0.06);
+      --glass-shadow-hover: 0 24px 50px -16px rgba(15, 23, 42, 0.16), 0 8px 18px -6px rgba(15, 23, 42, 0.08);
+
+      --pill-bg: rgba(15, 23, 42, 0.06);
+      --pill-active-bg: rgba(255, 255, 255, 0.92);
+      --pill-active-border: rgba(15, 23, 42, 0.12);
+
+      --row-hover: rgba(15, 23, 42, 0.04);
+      --row-selected: rgba(13, 148, 136, 0.11);
+      --divider: rgba(15, 23, 42, 0.08);
+      --grid-line: rgba(15, 23, 42, 0.08);
+
+      --sheen-color: rgba(255, 255, 255, 0.55);
+      --orb-opacity: 0.22;
+
+      --bar-spend-start: #475569;
+      --bar-spend-end: #64748B;
+      --bar-rev-start: #0F766E;
+      --bar-rev-end: #14B8A6;
+      --roas-stroke: #EA580C;
+    }
+
+    /* ==========================================================================
+       2. BASE & AMBIENT LIQUID MESH BACKDROP
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      font-family: var(--font-sans);
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      transition: background-color 0.45s var(--ease-spring), color 0.35s var(--ease-spring);
+      overflow-x: hidden;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Ambient breathing light orbs for authentic glass refraction */
+    .ambient-stage {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(110px);
+      opacity: var(--orb-opacity);
+      will-change: transform;
+      transition: opacity 0.5s var(--ease-spring);
+    }
+
+    .orb-teal {
+      width: 540px;
+      height: 540px;
+      background: radial-gradient(circle, #0D9488 0%, rgba(13, 148, 136, 0) 70%);
+      top: -140px;
+      left: -100px;
+      animation: breatheOrb1 18s ease-in-out infinite alternate;
+    }
+
+    .orb-sapphire {
+      width: 620px;
+      height: 620px;
+      background: radial-gradient(circle, #1E3A8A 0%, rgba(30, 58, 138, 0) 70%);
+      top: 18%;
+      right: -160px;
+      animation: breatheOrb2 22s ease-in-out infinite alternate;
+    }
+
+    .orb-amber {
+      width: 460px;
+      height: 460px;
+      background: radial-gradient(circle, #D97706 0%, rgba(217, 119, 6, 0) 70%);
+      bottom: -140px;
+      left: 32%;
+      opacity: calc(var(--orb-opacity) * 0.65);
+      animation: breatheOrb3 24s ease-in-out infinite alternate;
+    }
+
+    @keyframes breatheOrb1 {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(55px, 35px, 0) scale(1.12); }
+    }
+    @keyframes breatheOrb2 {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(-45px, 50px, 0) scale(1.08); }
+    }
+    @keyframes breatheOrb3 {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(40px, -40px, 0) scale(1.15); }
+    }
+
+    /* ==========================================================================
+       3. LAYOUT SHELL & GLASS MATERIALITY
+       ========================================================================== */
+    .dashboard-shell {
+      position: relative;
+      z-index: 1;
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 24px 20px 44px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .glass-panel {
+      position: relative;
+      background: var(--glass-bg);
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--glass-rim), var(--glass-shadow);
+      border-radius: 22px;
+      transition:
+        transform 0.35s var(--ease-spring),
+        background-color 0.35s var(--ease-spring),
+        border-color 0.35s var(--ease-spring),
+        box-shadow 0.35s var(--ease-spring);
+      overflow: hidden;
+    }
+
+    /* Pointer-tracking specular sheen */
+    .glass-interactive::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: radial-gradient(
+        480px circle at var(--mouse-x, 50%) var(--mouse-y, -20%),
+        var(--sheen-color),
+        transparent 58%
+      );
+      opacity: 0;
+      transition: opacity 0.35s var(--ease-spring);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .glass-interactive:hover::before {
+      opacity: 1;
+    }
+
+    .glass-interactive > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Staggered Entrance Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px) scale(0.99);
+      animation: panelReveal 0.65s var(--ease-spring) forwards;
+    }
+    .reveal-d1 { animation-delay: 0.04s; }
+    .reveal-d2 { animation-delay: 0.09s; }
+    .reveal-d3 { animation-delay: 0.14s; }
+    .reveal-d4 { animation-delay: 0.19s; }
+    .reveal-d5 { animation-delay: 0.24s; }
+    .reveal-d6 { animation-delay: 0.29s; }
+
+    @keyframes panelReveal {
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    /* ==========================================================================
+       4. HEADER & FLOATING CONTROLS
+       ========================================================================== */
+    .top-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 22px;
+    }
+
+    .brand-cluster {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(20, 184, 166, 0.24), rgba(99, 102, 241, 0.22));
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 8px 20px -6px rgba(13, 148, 136, 0.4);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .brand-titles h1 {
+      margin: 0;
+      font-size: 1.32rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+    }
+
+    .brand-titles p {
+      margin: 3px 0 0;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .header-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      border: 1px solid var(--glass-border);
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    .meta-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--teal-400);
+      box-shadow: 0 0 8px var(--teal-400);
+    }
+
+    /* Floating Glass Control Bar */
+    .control-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--glass-rim);
+    }
+
+    /* Sliding Segmented Control */
+    .segmented {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      padding: 2px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.14);
+    }
+
+    [data-theme="light"] .segmented {
+      background: rgba(15, 23, 42, 0.06);
+    }
+
+    .segmented-slider {
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      height: calc(100% - 4px);
+      border-radius: 999px;
+      background: var(--pill-active-bg);
+      border: 1px solid var(--pill-active-border);
+      box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      transition: transform 0.32s var(--ease-spring), width 0.32s var(--ease-spring);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .segmented button {
+      position: relative;
+      z-index: 1;
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: color 0.22s var(--ease-spring), transform 0.15s var(--ease-spring);
+      white-space: nowrap;
+    }
+
+    .segmented button:active {
+      transform: scale(0.96);
+    }
+
+    .segmented button.active {
+      color: var(--text-primary);
+    }
+
+    .theme-btn {
+      appearance: none;
+      border: 1px solid var(--glass-border);
+      background: var(--pill-active-bg);
+      color: var(--text-primary);
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      transition: transform 0.2s var(--ease-spring), background-color 0.25s ease;
+    }
+
+    .theme-btn:hover {
+      transform: scale(1.06);
+    }
+
+    .theme-btn:active {
+      transform: scale(0.94);
+    }
+
+    /* ==========================================================================
+       5. ROAS CONTEXT CALLOUT BANNER
+       ========================================================================== */
+    .context-banner {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 13px 18px;
+      border-radius: 18px;
+      border-left: 3px solid var(--teal-400);
+      font-size: 0.84rem;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    .context-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 8px;
+      background: rgba(20, 184, 166, 0.16);
+      color: var(--teal-400);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    [data-theme="light"] .context-icon {
+      color: var(--teal-600);
+      background: rgba(13, 148, 136, 0.12);
+    }
+
+    .context-banner strong {
+      color: var(--text-primary);
+      font-weight: 650;
+    }
+
+    /* ==========================================================================
+       6. BENTO KPI GRID
+       ========================================================================== */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .kpi-card {
+      padding: 18px 20px 17px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: default;
+    }
+
+    .kpi-card:hover {
+      transform: translateY(-2px);
+      background: var(--glass-bg-hover);
+      border-color: var(--glass-border-strong);
+      box-shadow: var(--glass-rim), var(--glass-shadow-hover);
+    }
+
+    .kpi-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .kpi-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--text-muted);
+    }
+
+    .kpi-badge {
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+      border: 1px solid transparent;
+    }
+
+    .kpi-badge.teal {
+      background: rgba(20, 184, 166, 0.15);
+      color: var(--teal-400);
+      border-color: rgba(45, 212, 191, 0.25);
+    }
+    [data-theme="light"] .kpi-badge.teal {
+      background: rgba(13, 148, 136, 0.12);
+      color: #0F766E;
+      border-color: rgba(13, 148, 136, 0.24);
+    }
+
+    .kpi-badge.indigo {
+      background: rgba(99, 102, 241, 0.16);
+      color: #A5B4FC;
+      border-color: rgba(129, 140, 248, 0.25);
+    }
+    [data-theme="light"] .kpi-badge.indigo {
+      background: rgba(79, 70, 229, 0.10);
+      color: #4338CA;
+      border-color: rgba(79, 70, 229, 0.22);
+    }
+
+    .kpi-value {
+      font-size: clamp(1.62rem, 2.2vw, 2.05rem);
+      font-weight: 750;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      color: var(--text-primary);
+      transition: opacity 0.2s ease, transform 0.25s var(--ease-spring);
+    }
+
+    .kpi-accent-bar {
+      height: 3px;
+      width: 38px;
+      border-radius: 999px;
+      margin-top: 2px;
+    }
+
+    .kpi-accent-bar.teal {
+      background: linear-gradient(90deg, var(--teal-500), var(--teal-400));
+      box-shadow: 0 0 12px var(--teal-glow);
+    }
+
+    .kpi-accent-bar.indigo {
+      background: linear-gradient(90deg, var(--indigo-500), var(--slate-400));
+      box-shadow: 0 0 12px var(--indigo-glow);
+    }
+
+    .kpi-caption {
+      font-size: 0.77rem;
+      line-height: 1.42;
+      color: var(--text-secondary);
+    }
+
+    /* ==========================================================================
+       7. MAIN ANALYTICS GRID (CHANNEL BREAKDOWN + WEEKLY TREND)
+       ========================================================================== */
+    .main-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.06fr) minmax(0, 1.14fr);
+      gap: 18px;
+      align-items: start;
+    }
+
+    .module-panel {
+      padding: 20px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .module-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .module-title-group h2 {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    .module-title-group p {
+      margin: 3px 0 0;
+      font-size: 0.77rem;
+      color: var(--text-muted);
+    }
+
+    /* Channel Horizontal Bar Chart */
+    .channel-chart-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .channel-row-bar {
+      display: grid;
+      grid-template-columns: 158px minmax(0, 1fr) 74px;
+      align-items: center;
+      gap: 12px;
+      padding: 7px 10px;
+      border-radius: 13px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 0.22s var(--ease-spring), border-color 0.22s var(--ease-spring), transform 0.22s var(--ease-spring);
+    }
+
+    .channel-row-bar:hover {
+      background: var(--row-hover);
+      transform: translateX(2px);
+    }
+
+    .channel-row-bar.selected {
+      background: var(--row-selected);
+      border-color: rgba(45, 212, 191, 0.35);
+    }
+
+    .ch-name {
+      font-size: 0.79rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      text-align: right;
+    }
+
+    .ch-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .bar-track {
+      height: 11px;
+      width: 100%;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.12);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .bar-track.spend-track {
+      height: 8px;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      width: 0%;
+      transition: width 0.65s var(--ease-spring), filter 0.22s ease;
+    }
+
+    .bar-fill.rev {
+      background: linear-gradient(90deg, var(--bar-rev-start), var(--bar-rev-end));
+      box-shadow: 0 0 12px rgba(20, 184, 166, 0.35);
+    }
+
+    .bar-fill.spend {
+      background: linear-gradient(90deg, var(--bar-spend-start), var(--bar-spend-end));
+    }
+
+    .channel-row-bar:hover .bar-fill.rev {
+      filter: brightness(1.14);
+    }
+
+    .ch-val {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    /* Sortable Glass Table */
+    .table-scroll {
+      width: 100%;
+      overflow-x: auto;
+      border-radius: 14px;
+      border: 1px solid var(--divider);
+      background: rgba(0, 0, 0, 0.12);
+    }
+
+    [data-theme="light"] .table-scroll {
+      background: rgba(255, 255, 255, 0.45);
+    }
+
+    table.glass-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.78rem;
+      min-width: 520px;
+    }
+
+    .glass-table th {
+      text-align: right;
+      padding: 10px 11px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--divider);
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+      transition: color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .glass-table th:first-child {
+      text-align: left;
+    }
+
+    .glass-table th:hover {
+      color: var(--text-primary);
+      background: var(--row-hover);
+    }
+
+    .sort-arrow {
+      display: inline-block;
+      margin-left: 4px;
+      opacity: 0.35;
+      font-size: 0.68rem;
+      transition: opacity 0.2s ease, transform 0.2s var(--ease-spring);
+    }
+
+    .glass-table th.sorted .sort-arrow {
+      opacity: 1;
+      color: var(--teal-400);
+    }
+
+    [data-theme="light"] .glass-table th.sorted .sort-arrow {
+      color: var(--teal-600);
+    }
+
+    .glass-table td {
+      padding: 9px 11px;
+      text-align: right;
+      border-bottom: 1px solid var(--divider);
+      color: var(--text-secondary);
+      white-space: nowrap;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .glass-table td:first-child {
+      text-align: left;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .glass-table tbody tr {
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .glass-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .glass-table tbody tr:hover td {
+      background: var(--row-hover);
+    }
+
+    .glass-table tbody tr.selected td {
+      background: var(--row-selected);
+      color: var(--text-primary);
+    }
+
+    .roas-pill {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.73rem;
+      background: rgba(20, 184, 166, 0.16);
+      color: var(--teal-400);
+    }
+
+    [data-theme="light"] .roas-pill {
+      background: rgba(13, 148, 136, 0.12);
+      color: #0F766E;
+    }
+
+    .na-muted {
+      color: var(--text-muted);
+      opacity: 0.7;
+    }
+
+    /* ==========================================================================
+       8. WEEKLY TREND SVG COMBO CHART
+       ========================================================================== */
+    .series-toggles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .series-pill {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      border: 1px solid var(--glass-border);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.18s var(--ease-spring), opacity 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .series-pill:hover {
+      background: var(--glass-bg-hover);
+      border-color: var(--glass-border-strong);
+    }
+
+    .series-pill:active {
+      transform: scale(0.96);
+    }
+
+    .series-pill.off {
+      opacity: 0.42;
+    }
+
+    .swatch {
+      width: 9px;
+      height: 9px;
+      border-radius: 3px;
+      display: inline-block;
+    }
+
+    .swatch.spend { background: var(--bar-spend-end); }
+    .swatch.rev { background: var(--teal-400); box-shadow: 0 0 8px var(--teal-glow); }
+    .swatch.roas { border-radius: 50%; background: var(--roas-stroke); box-shadow: 0 0 8px var(--amber-glow); }
+
+    .svg-chart-container {
+      position: relative;
+      width: 100%;
+    }
+
+    .weekly-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      overflow: visible;
+    }
+
+    .svg-axis-label {
+      font-size: 10px;
+      fill: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .svg-grid-line {
+      stroke: var(--grid-line);
+      stroke-dasharray: 3 4;
+    }
+
+    .svg-bar {
+      transition: opacity 0.25s ease, filter 0.2s ease, transform 0.3s var(--ease-spring);
+      transform-origin: bottom;
+    }
+
+    .svg-roas-path {
+      fill: none;
+      stroke: var(--roas-stroke);
+      stroke-width: 2.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      filter: drop-shadow(0 0 7px var(--amber-glow));
+      transition: opacity 0.25s ease;
+    }
+
+    .svg-roas-node {
+      fill: var(--bg-canvas);
+      stroke: var(--roas-stroke);
+      stroke-width: 2.4;
+      transition: r 0.2s var(--ease-spring), opacity 0.25s ease;
+    }
+
+    .svg-crosshair {
+      stroke: var(--glass-border-strong);
+      stroke-width: 1.2;
+      stroke-dasharray: 4 3;
+      opacity: 0;
+      transition: opacity 0.16s ease;
+      pointer-events: none;
+    }
+
+    .svg-hover-band {
+      fill: transparent;
+      cursor: crosshair;
+    }
+
+    .chart-footnote {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      padding-top: 4px;
+      border-top: 1px solid var(--divider);
+    }
+
+    /* ==========================================================================
+       9. FLOATING GLASS TOOLTIP
+       ========================================================================== */
+    .glass-tooltip {
+      position: fixed;
+      z-index: 999;
+      pointer-events: none;
+      min-width: 215px;
+      max-width: 280px;
+      padding: 12px 14px;
+      border-radius: 16px;
+      background: var(--glass-bg-elevated);
+      backdrop-filter: blur(24px) saturate(200%);
+      -webkit-backdrop-filter: blur(24px) saturate(200%);
+      border: 1px solid var(--glass-border-strong);
+      box-shadow: var(--glass-rim), 0 18px 36px -10px rgba(0, 0, 0, 0.55);
+      color: var(--text-primary);
+      font-size: 0.77rem;
+      opacity: 0;
+      transform: translate3d(0, 6px, 0) scale(0.97);
+      transition: opacity 0.16s ease, transform 0.2s var(--ease-spring);
+    }
+
+    .glass-tooltip.visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    .tt-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.82rem;
+      margin-bottom: 8px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--divider);
+    }
+
+    .tt-tag {
+      font-size: 0.67rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(249, 115, 22, 0.18);
+      color: var(--coral-400);
+    }
+
+    .tt-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      margin: 4px 0;
+    }
+
+    .tt-key {
+      color: var(--text-muted);
+    }
+
+    .tt-val {
+      font-weight: 650;
+      color: var(--text-primary);
+    }
+
+    /* ==========================================================================
+       10. FOOTER GOVERNANCE & QUALITY BRIDGE DOCK
+       ========================================================================== */
+    .governance-dock {
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .gov-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .gov-pills {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .gov-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      border: 1px solid var(--glass-border);
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+    }
+
+    .gov-pill strong {
+      color: var(--text-primary);
+      font-weight: 650;
+    }
+
+    .qa-trigger {
+      position: relative;
+      appearance: none;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.16s var(--ease-spring);
+    }
+
+    .qa-trigger:hover {
+      background: var(--glass-bg-hover);
+      border-color: var(--glass-border-strong);
+    }
+
+    .qa-trigger:active {
+      transform: scale(0.97);
+    }
+
+    .badge-pass {
+      color: var(--emerald-400);
+      font-weight: 700;
+    }
+    [data-theme="light"] .badge-pass {
+      color: #059669;
+    }
+
+    .badge-warn {
+      color: var(--amber-400);
+      font-weight: 700;
+    }
+    [data-theme="light"] .badge-warn {
+      color: #B45309;
+    }
+
+    .qa-popover {
+      display: none;
+      margin-top: 2px;
+      padding: 10px 14px;
+      border-radius: 13px;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.32);
+      font-size: 0.76rem;
+      color: var(--text-primary);
+      animation: panelReveal 0.28s var(--ease-spring) forwards;
+    }
+
+    .qa-popover.open {
+      display: block;
+    }
+
+    .bridge-pill {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border-radius: 14px;
+      background: var(--pill-bg);
+      border: 1px solid var(--glass-border);
+      font-size: 0.76rem;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+
+    .bridge-highlight {
+      color: var(--teal-400);
+      font-weight: 700;
+    }
+
+    [data-theme="light"] .bridge-highlight {
+      color: #0F766E;
+    }
+
+    /* ==========================================================================
+       11. RESPONSIVE BREAKPOINTS & REDUCED MOTION
+       ========================================================================== */
+    @media (max-width: 1080px) {
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .main-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .dashboard-shell {
+        padding: 14px 12px 32px;
+        gap: 14px;
+      }
+      .top-header {
+        padding: 15px 16px;
+      }
+      .kpi-grid {
+        grid-template-columns: 1fr;
+      }
+      .module-panel {
+        padding: 16px;
+      }
+      .channel-row-bar {
+        grid-template-columns: 112px minmax(0, 1fr) 62px;
+        gap: 8px;
+        padding: 6px;
+      }
+      .ch-name {
+        font-size: 0.74rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .orb {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Ambient Breathing Mesh Light Orbs -->
+  <div class="ambient-stage" aria-hidden="true">
+    <div class="orb orb-teal"></div>
+    <div class="orb orb-sapphire"></div>
+    <div class="orb orb-amber"></div>
+  </div>
+
+  <!-- Main Dashboard Container -->
+  <main class="dashboard-shell">
+    <!-- 1. HEADER & FLOATING CONTROLS -->
+    <header class="glass-panel glass-interactive top-header reveal reveal-d1">
+      <div class="brand-cluster">
+        <div class="brand-mark" aria-hidden="true">
+          <!-- Minimalist Geometric SVG Brand Mark for Noor Atelier -->
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2.5L21.5 12L12 21.5L2.5 12L12 2.5Z" stroke="url(#noorGrad)" stroke-width="1.8"/>
+            <path d="M12 6.5L17.5 12L12 17.5L6.5 12L12 6.5Z" fill="url(#noorGrad)" fill-opacity="0.28" stroke="url(#noorGrad)" stroke-width="1.4"/>
+            <circle cx="12" cy="12" r="2.2" fill="#2DD4BF"/>
+            <defs>
+              <linearGradient id="noorGrad" x1="2.5" y1="2.5" x2="21.5" y2="21.5" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#2DD4BF"/>
+                <stop offset="1" stop-color="#818CF8"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="brand-titles">
+          <h1>Noor Atelier</h1>
+          <p>Q1 2025 Marketing Performance</p>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <div class="meta-pills tabular">
+          <span class="meta-pill"><span class="meta-dot"></span>2025-01-01 &rarr; 2025-03-31</span>
+          <span class="meta-pill">PKT (UTC+5)</span>
+          <span class="meta-pill">FX: 278.50 PKR/USD</span>
+        </div>
+
+        <div class="control-bar" role="toolbar" aria-label="Display settings">
+          <!-- Currency Switcher -->
+          <div class="segmented" id="currencySegmented" role="group" aria-label="Currency">
+            <div class="segmented-slider" id="currencySlider"></div>
+            <button type="button" class="active" data-currency="PKR">PKR</button>
+            <button type="button" data-currency="USD">USD</button>
+          </div>
+
+          <!-- Theme Switcher -->
+          <button type="button" class="theme-btn" id="themeToggle" aria-label="Switch to Light Frosted Glass" title="Toggle Dark / Light Glass">
+            <svg id="themeIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:block;">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg id="themeIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. ROAS CONTEXT CALLOUT -->
+    <section class="glass-panel context-banner reveal reveal-d2" aria-label="ROAS Context">
+      <div class="context-icon" aria-hidden="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" y1="16" x2="12" y2="12"></line>
+          <line x1="12" y1="8" x2="12.01" y2="8"></line>
+        </svg>
+      </div>
+      <div>
+        <strong>ROAS Context:</strong> Blended ROAS (<strong>3.6x</strong>) compares total net store revenue across all channels (after refunds) to clean ad spend. Platform dashboards report higher ad-only ROAS (Google <strong>3.9x</strong>, Meta <strong>3.1x</strong>) because they use self-attributed sales before store refunds.
+      </div>
+    </section>
+
+    <!-- 3. BENTO KPI CARDS -->
+    <section class="kpi-grid reveal reveal-d3" aria-label="Key Performance Indicators">
+      <!-- KPI 1: Blended ROAS -->
+      <article class="glass-panel glass-interactive kpi-card">
+        <div class="kpi-top">
+          <span class="kpi-label">Blended ROAS</span>
+          <span class="kpi-badge teal tabular">Clean vs 3.56x Raw</span>
+        </div>
+        <div>
+          <div class="kpi-value tabular" id="kpiRoas">3.6x</div>
+          <div class="kpi-accent-bar teal"></div>
+        </div>
+        <div class="kpi-caption">Every 1 PKR spent returned 3.62 PKR in net store sales.</div>
+      </article>
+
+      <!-- KPI 2: True CPA -->
+      <article class="glass-panel glass-interactive kpi-card">
+        <div class="kpi-top">
+          <span class="kpi-label">True CPA</span>
+          <span class="kpi-badge indigo tabular">6,824 Orders</span>
+        </div>
+        <div>
+          <div class="kpi-value tabular" id="kpiCpa">PKR 1,343</div>
+          <div class="kpi-accent-bar indigo"></div>
+        </div>
+        <div class="kpi-caption">Average ad cost per non-refunded order (6,824 orders).</div>
+      </article>
+
+      <!-- KPI 3: Total Clean Spend -->
+      <article class="glass-panel glass-interactive kpi-card">
+        <div class="kpi-top">
+          <span class="kpi-label">Total Clean Spend</span>
+          <span class="kpi-badge indigo tabular">-136 Dupes</span>
+        </div>
+        <div>
+          <div class="kpi-value tabular" id="kpiSpend">PKR 9,166,920</div>
+          <div class="kpi-accent-bar indigo"></div>
+        </div>
+        <div class="kpi-caption">PKR 3,889,582 + USD 18,949.15 (136 duplicate ad rows removed).</div>
+      </article>
+
+      <!-- KPI 4: Net Revenue -->
+      <article class="glass-panel glass-interactive kpi-card">
+        <div class="kpi-top">
+          <span class="kpi-label">Net Revenue</span>
+          <span class="kpi-badge teal tabular">After Refunds</span>
+        </div>
+        <div>
+          <div class="kpi-value tabular" id="kpiRevenue">PKR 33,180,852</div>
+          <div class="kpi-accent-bar teal"></div>
+        </div>
+        <div class="kpi-caption">PKR 29,630,573 + USD 12,747.86 after PKR 2,652,683 refunds.</div>
+      </article>
+    </section>
+
+    <!-- 4. MAIN ANALYTICS GRID -->
+    <section class="main-grid">
+      <!-- LEFT MODULE: CHANNEL BREAKDOWN -->
+      <article class="glass-panel glass-interactive module-panel reveal reveal-d4">
+        <div class="module-header">
+          <div class="module-title-group">
+            <h2>Channel Breakdown</h2>
+            <p>Net Revenue vs. Clean Ad Spend &mdash; click a channel to cross-highlight</p>
+          </div>
+          <div class="segmented" id="channelFilterSegmented" role="tablist" aria-label="Channel category filter">
+            <div class="segmented-slider" id="channelFilterSlider"></div>
+            <button type="button" class="active" data-filter="all" role="tab" aria-selected="true">All Channels (7)</button>
+            <button type="button" data-filter="paid" role="tab" aria-selected="false">Paid Media (2)</button>
+            <button type="button" data-filter="owned" role="tab" aria-selected="false">Organic &amp; Owned (5)</button>
+          </div>
+        </div>
+
+        <!-- Interactive Horizontal Liquid-Glass Pill Bars -->
+        <div class="channel-chart-wrap" id="channelChart"></div>
+
+        <!-- Sortable Glass Data Table -->
+        <div class="table-scroll">
+          <table class="glass-table tabular" id="channelTable">
+            <thead>
+              <tr>
+                <th data-sort="name">Channel <span class="sort-arrow">&#8597;</span></th>
+                <th data-sort="spend">Spend <span class="sort-arrow">&#8597;</span></th>
+                <th data-sort="revenue" class="sorted">Net Revenue <span class="sort-arrow">&#8595;</span></th>
+                <th data-sort="orders">Orders <span class="sort-arrow">&#8597;</span></th>
+                <th data-sort="roas">ROAS <span class="sort-arrow">&#8597;</span></th>
+                <th data-sort="cpa">CPA <span class="sort-arrow">&#8597;</span></th>
+              </tr>
+            </thead>
+            <tbody id="channelTableBody"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <!-- RIGHT MODULE: WEEKLY TREND -->
+      <article class="glass-panel glass-interactive module-panel reveal reveal-d5">
+        <div class="module-header">
+          <div class="module-title-group">
+            <h2>Weekly Trend</h2>
+            <p>14 Monday-start weeks: Spend, Net Revenue &amp; Blended ROAS (0x&ndash;5x)</p>
+          </div>
+          <div class="series-toggles" role="group" aria-label="Toggle chart series">
+            <button type="button" class="series-pill" data-series="spend" aria-pressed="true">
+              <span class="swatch spend"></span>Weekly Spend
+            </button>
+            <button type="button" class="series-pill" data-series="revenue" aria-pressed="true">
+              <span class="swatch rev"></span>Weekly Net Revenue
+            </button>
+            <button type="button" class="series-pill" data-series="roas" aria-pressed="true">
+              <span class="swatch roas"></span>Blended ROAS (0x&ndash;5x)
+            </button>
+          </div>
+        </div>
+
+        <div class="svg-chart-container">
+          <svg id="weeklySvg" class="weekly-svg tabular" viewBox="0 0 640 340" role="img" aria-label="Weekly Spend, Net Revenue, and Blended ROAS combo chart"></svg>
+        </div>
+
+        <div class="chart-footnote">
+          <span>Peak performance: <strong style="color:var(--text-primary);">Week 03-24</strong> (4.10x ROAS)</span>
+          <span>Hover any week column for exact figures &bull; Week 03-31 is partial (1 day)</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- 5. FOOTER GOVERNANCE & QUALITY BRIDGE DOCK -->
+    <footer class="glass-panel governance-dock reveal reveal-d6">
+      <div class="gov-row">
+        <div class="gov-pills">
+          <div class="gov-pill">
+            <strong>Sources:</strong> Google Ads, Meta Ads, &amp; Shopify/CRM Leads (reconciled Q1 2025)
+          </div>
+          <div class="gov-pill tabular">
+            <strong>Last Refresh:</strong> 2026-12-12 14:38</div>
+          <button type="button" class="gov-pill qa-trigger" id="qaGateBtn" aria-expanded="false" aria-controls="qaPopover">
+            <strong>QA Gate:</strong>
+            <span class="badge-pass">7 PASS</span>
+            <span style="opacity:0.4;">&middot;</span>
+            <span class="badge-warn">1 WARN &#9432;</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="qa-popover" id="qaPopover" role="status">
+        <strong>QA Warning Detail:</strong> Google Campaign ID <code class="tabular" style="font-weight:700;">17845120302</code> collision disambiguated cleanly during Q1 2025 reconciliation. All 7 core integrity checks passed.
+      </div>
+
+      <div class="bridge-pill tabular">
+        <strong>Quality Bridge:</strong>
+        <span id="bridgeText">
+          Raw (3.56x ROAS &middot; PKR 1,379 CPA) &rarr; <span class="bridge-highlight">Clean (3.62x ROAS &middot; PKR 1,343 CPA)</span>
+        </span>
+        <span>after removing 136 duplicate Meta ad rows (<span id="bridgeDupes">PKR 888,559</span>) and <span id="bridgeRefunds">PKR 2,652,683</span> in refunds.</span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Floating Glass Tooltip -->
+  <div class="glass-tooltip tabular" id="floatingTooltip" role="tooltip" aria-hidden="true"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* ========================================================================
+         1. EXACT SOURCE DATA (100% FIDELITY)
+         ======================================================================== */
+      const FX_RATE = 278.50;
+      const TOTAL_NET_REVENUE = 33180852;
+
+      const KPI_DATA = {
+        "roas": "3.6x",
+        "cpaPKR": 1343,
+        "spendPKR": 9166920,
+        "revenuePKR": 33180852,
+        "rawCpaPKR": 1379,
+        "dupesPKR": 888559,
+        "refundsPKR": 2652683
+};
+
+      const CHANNELS = [
+        {
+                "id": "meta",
+                "name": "Meta Ads",
+                "type": "paid",
+                "spend": 5305166,
+                "revenue": 12024057,
+                "orders": 2564,
+                "roas": 2.3,
+                "cpa": 2069
+        },
+        {
+                "id": "google",
+                "name": "Google Ads",
+                "type": "paid",
+                "spend": 3861754,
+                "revenue": 11925533,
+                "orders": 2331,
+                "roas": 3.1,
+                "cpa": 1657
+        },
+        {
+                "id": "unattributed",
+                "name": "Unattributed (Direct / Unknown)",
+                "type": "owned",
+                "spend": 0,
+                "revenue": 3362769,
+                "orders": 687,
+                "roas": null,
+                "cpa": null
+        },
+        {
+                "id": "organic",
+                "name": "Organic (Search & Social)",
+                "type": "owned",
+                "spend": 0,
+                "revenue": 3164921,
+                "orders": 668,
+                "roas": null,
+                "cpa": null
+        },
+        {
+                "id": "email",
+                "name": "Email (Klaviyo)",
+                "type": "owned",
+                "spend": 0,
+                "revenue": 1546854,
+                "orders": 328,
+                "roas": null,
+                "cpa": null
+        },
+        {
+                "id": "whatsapp",
+                "name": "WhatsApp",
+                "type": "owned",
+                "spend": 0,
+                "revenue": 949166,
+                "orders": 199,
+                "roas": null,
+                "cpa": null
+        },
+        {
+                "id": "referral",
+                "name": "Referral & Influencers",
+                "type": "owned",
+                "spend": 0,
+                "revenue": 207552,
+                "orders": 47,
+                "roas": null,
+                "cpa": null
+        }
+];
+
+      const WEEKLY_DATA = [
+        {
+                "week": "12-30",
+                "spend": 403706,
+                "revenue": 1556164,
+                "roas": 3.85
+        },
+        {
+                "week": "01-06",
+                "spend": 559524,
+                "revenue": 2206994,
+                "roas": 3.94
+        },
+        {
+                "week": "01-13",
+                "spend": 584211,
+                "revenue": 2219944,
+                "roas": 3.8
+        },
+        {
+                "week": "01-20",
+                "spend": 639530,
+                "revenue": 2260643,
+                "roas": 3.53
+        },
+        {
+                "week": "01-27",
+                "spend": 669511,
+                "revenue": 2464314,
+                "roas": 3.68
+        },
+        {
+                "week": "02-03",
+                "spend": 769016,
+                "revenue": 2651795,
+                "roas": 3.45
+        },
+        {
+                "week": "02-10",
+                "spend": 775518,
+                "revenue": 2968044,
+                "roas": 3.83
+        },
+        {
+                "week": "02-17",
+                "spend": 722648,
+                "revenue": 2225912,
+                "roas": 3.08
+        },
+        {
+                "week": "02-24",
+                "spend": 769284,
+                "revenue": 2585532,
+                "roas": 3.36
+        },
+        {
+                "week": "03-03",
+                "spend": 765293,
+                "revenue": 2790769,
+                "roas": 3.65
+        },
+        {
+                "week": "03-10",
+                "spend": 802447,
+                "revenue": 2726259,
+                "roas": 3.4
+        },
+        {
+                "week": "03-17",
+                "spend": 777018,
+                "revenue": 2771568,
+                "roas": 3.57
+        },
+        {
+                "week": "03-24",
+                "spend": 810130,
+                "revenue": 3319814,
+                "roas": 4.1,
+                "note": "Peak Week"
+        },
+        {
+                "week": "03-31",
+                "spend": 119087,
+                "revenue": 433099,
+                "roas": 3.64,
+                "note": "Partial Week"
+        }
+];
+
+      /* ========================================================================
+         2. APPLICATION STATE
+         ======================================================================== */
+      const state = {
+        currency: "PKR",
+        theme: "dark",
+        channelFilter: "all",
+        sortKey: "revenue",
+        sortDir: "desc",
+        selectedChannelId: null,
+        series: { spend: true, revenue: true, roas: true }
+      };
+
+      /* ========================================================================
+         3. FORMATTERS
+         ======================================================================== */
+      function formatMoney(pkrVal, decimals) {
+        if (pkrVal === null || pkrVal === undefined) return "N/A";
+        if (state.currency === "USD") {
+          const usd = pkrVal / FX_RATE;
+          const d = decimals !== undefined ? decimals : (usd < 100 ? 2 : 0);
+          return "$" + usd.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+        }
+        return "PKR " + Math.round(pkrVal).toLocaleString("en-US");
+      }
+
+      function formatCompactMoney(pkrVal) {
+        if (state.currency === "USD") {
+          const usd = pkrVal / FX_RATE;
+          if (usd >= 1000000) return "$" + (usd / 1000000).toFixed(2) + "M";
+          if (usd >= 1000) return "$" + (usd / 1000).toFixed(1) + "K";
+          return "$" + usd.toFixed(0);
+        }
+        if (pkrVal >= 1000000) return (pkrVal / 1000000).toFixed(2) + "M";
+        if (pkrVal >= 1000) return (pkrVal / 1000).toFixed(0) + "K";
+        return String(Math.round(pkrVal));
+      }
+
+      /* ========================================================================
+         4. POINTER-TRACKING SPECULAR SHEEN
+         ======================================================================== */
+      function initSpecularSheen() {
+        const panels = document.querySelectorAll(".glass-interactive");
+        panels.forEach((panel) => {
+          panel.addEventListener("pointermove", (e) => {
+            const rect = panel.getBoundingClientRect();
+            panel.style.setProperty("--mouse-x", (e.clientX - rect.left) + "px");
+            panel.style.setProperty("--mouse-y", (e.clientY - rect.top) + "px");
+          });
+        });
+      }
+
+      /* ========================================================================
+         5. SLIDING SEGMENTED PILL HELPER
+         ======================================================================== */
+      function positionSlider(containerId, sliderId) {
+        const container = document.getElementById(containerId);
+        const slider = document.getElementById(sliderId);
+        if (!container || !slider) return;
+        const activeBtn = container.querySelector("button.active");
+        if (!activeBtn) return;
+        slider.style.width = activeBtn.offsetWidth + "px";
+        slider.style.transform = `translateX(${activeBtn.offsetLeft - 2}px)`;
+      }
+
+      /* ========================================================================
+         6. FLOATING GLASS TOOLTIP
+         ======================================================================== */
+      const tooltipEl = document.getElementById("floatingTooltip");
+
+      function showTooltip(html, clientX, clientY) {
+        tooltipEl.innerHTML = html;
+        tooltipEl.classList.add("visible");
+        tooltipEl.setAttribute("aria-hidden", "false");
+        moveTooltip(clientX, clientY);
+      }
+
+      function moveTooltip(clientX, clientY) {
+        const pad = 14;
+        const ttRect = tooltipEl.getBoundingClientRect();
+        let x = clientX + 16;
+        let y = clientY - ttRect.height / 2;
+
+        if (x + ttRect.width + pad > window.innerWidth) {
+          x = clientX - ttRect.width - 16;
+        }
+        if (y < pad) y = pad;
+        if (y + ttRect.height + pad > window.innerHeight) {
+          y = window.innerHeight - ttRect.height - pad;
+        }
+        tooltipEl.style.left = x + "px";
+        tooltipEl.style.top = y + "px";
+      }
+
+      function hideTooltip() {
+        tooltipEl.classList.remove("visible");
+        tooltipEl.setAttribute("aria-hidden", "true");
+      }
+
+      /* ========================================================================
+         7. RENDER KPI CARDS & GOVERNANCE BRIDGE
+         ======================================================================== */
+      function renderKPIs() {
+        document.getElementById("kpiCpa").textContent = formatMoney(KPI_DATA.cpaPKR, state.currency === "USD" ? 2 : 0);
+        document.getElementById("kpiSpend").textContent = formatMoney(KPI_DATA.spendPKR, 0);
+        document.getElementById("kpiRevenue").textContent = formatMoney(KPI_DATA.revenuePKR, 0);
+
+        const rawCpa = formatMoney(KPI_DATA.rawCpaPKR, state.currency === "USD" ? 2 : 0);
+        const cleanCpa = formatMoney(KPI_DATA.cpaPKR, state.currency === "USD" ? 2 : 0);
+        document.getElementById("bridgeText").innerHTML =
+          `Raw (3.56x ROAS &middot; ${rawCpa} CPA) &rarr; <span class="bridge-highlight">Clean (3.62x ROAS &middot; ${cleanCpa} CPA)</span>`;
+        document.getElementById("bridgeDupes").textContent = formatMoney(KPI_DATA.dupesPKR, 0);
+        document.getElementById("bridgeRefunds").textContent = formatMoney(KPI_DATA.refundsPKR, 0);
+      }
+
+      /* ========================================================================
+         8. RENDER CHANNEL BREAKDOWN (CHART + SORTABLE TABLE)
+         ======================================================================== */
+      function getFilteredChannels() {
+        let list = CHANNELS.filter((ch) => {
+          if (state.channelFilter === "paid") return ch.type === "paid";
+          if (state.channelFilter === "owned") return ch.type === "owned";
+          return true;
+        });
+
+        const key = state.sortKey;
+        const dir = state.sortDir === "asc" ? 1 : -1;
+
+        list.sort((a, b) => {
+          const av = a[key];
+          const bv = b[key];
+          if (av === null && bv === null) return 0;
+          if (av === null) return 1;
+          if (bv === null) return -1;
+          if (typeof av === "string") return av.localeCompare(bv) * dir;
+          return (av - bv) * dir;
+        });
+
+        return list;
+      }
+
+      function renderChannels() {
+        const list = getFilteredChannels();
+        const maxRev = Math.max(...CHANNELS.map((c) => c.revenue));
+        const chartEl = document.getElementById("channelChart");
+        const tbodyEl = document.getElementById("channelTableBody");
+
+        // 1. Horizontal Pill Bars
+        chartEl.innerHTML = "";
+        list.forEach((ch) => {
+          const revPct = (ch.revenue / maxRev) * 100;
+          const spendPct = (ch.spend / maxRev) * 100;
+          const sharePct = ((ch.revenue / TOTAL_NET_REVENUE) * 100).toFixed(1);
+
+          const row = document.createElement("div");
+          row.className = "channel-row-bar" + (state.selectedChannelId === ch.id ? " selected" : "");
+          row.dataset.id = ch.id;
+          row.innerHTML = `
+            <div class="ch-name" title="${ch.name}">${ch.name}</div>
+            <div class="ch-bars">
+              <div class="bar-track"><div class="bar-fill rev" data-w="${revPct.toFixed(2)}%"></div></div>
+              ${ch.spend > 0 ? `<div class="bar-track spend-track"><div class="bar-fill spend" data-w="${spendPct.toFixed(2)}%"></div></div>` : ""}
+            </div>
+            <div class="ch-val tabular">${formatCompactMoney(ch.revenue)}</div>
+          `;
+
+          row.addEventListener("click", () => toggleChannelSelection(ch.id));
+          row.addEventListener("pointerenter", (e) => {
+            const html = `
+              <div class="tt-header">
+                <span>${ch.name}</span>
+                <span class="tt-tag">${sharePct}% Share</span>
+              </div>
+              <div class="tt-row"><span class="tt-key">Net Revenue</span><span class="tt-val">${formatMoney(ch.revenue, 0)}</span></div>
+              <div class="tt-row"><span class="tt-key">Clean Spend</span><span class="tt-val">${ch.spend > 0 ? formatMoney(ch.spend, 0) : "—"}</span></div>
+              <div class="tt-row"><span class="tt-key">Orders</span><span class="tt-val">${ch.orders.toLocaleString("en-US")}</span></div>
+              <div class="tt-row"><span class="tt-key">ROAS</span><span class="tt-val">${ch.roas !== null ? ch.roas.toFixed(1) + "x" : "N/A"}</span></div>
+              <div class="tt-row"><span class="tt-key">CPA</span><span class="tt-val">${ch.cpa !== null ? formatMoney(ch.cpa, state.currency === "USD" ? 2 : 0) : "N/A"}</span></div>
+            `;
+            showTooltip(html, e.clientX, e.clientY);
+          });
+          row.addEventListener("pointermove", (e) => moveTooltip(e.clientX, e.clientY));
+          row.addEventListener("pointerleave", hideTooltip);
+
+          chartEl.appendChild(row);
+        });
+
+        // Animate bar widths smoothly on next frame
+        requestAnimationFrame(() => {
+          chartEl.querySelectorAll(".bar-fill").forEach((bar) => {
+            bar.style.width = bar.dataset.w;
+          });
+        });
+
+        // 2. Sortable Table Rows
+        tbodyEl.innerHTML = "";
+        list.forEach((ch) => {
+          const tr = document.createElement("tr");
+          if (state.selectedChannelId === ch.id) tr.classList.add("selected");
+          tr.dataset.id = ch.id;
+          tr.innerHTML = `
+            <td>${ch.name}</td>
+            <td>${ch.spend > 0 ? formatMoney(ch.spend, 0) : '<span class="na-muted">&mdash;</span>'}</td>
+            <td style="font-weight:650; color:var(--text-primary);">${formatMoney(ch.revenue, 0)}</td>
+            <td>${ch.orders.toLocaleString("en-US")}</td>
+            <td>${ch.roas !== null ? `<span class="roas-pill">${ch.roas.toFixed(1)}x</span>` : '<span class="na-muted">N/A</span>'}</td>
+            <td>${ch.cpa !== null ? formatMoney(ch.cpa, state.currency === "USD" ? 2 : 0) : '<span class="na-muted">N/A</span>'}</td>
+          `;
+          tr.addEventListener("click", () => toggleChannelSelection(ch.id));
+          tbodyEl.appendChild(tr);
+        });
+
+        // Update sort header indicators
+        document.querySelectorAll("#channelTable th[data-sort]").forEach((th) => {
+          const isSorted = th.dataset.sort === state.sortKey;
+          th.classList.toggle("sorted", isSorted);
+          const arrow = th.querySelector(".sort-arrow");
+          if (arrow) {
+            arrow.innerHTML = isSorted ? (state.sortDir === "asc" ? "&#8593;" : "&#8595;") : "&#8597;";
+          }
+        });
+      }
+
+      function toggleChannelSelection(id) {
+        state.selectedChannelId = state.selectedChannelId === id ? null : id;
+        renderChannels();
+      }
+
+      /* ========================================================================
+         9. RENDER WEEKLY TREND SVG COMBO CHART
+         ======================================================================== */
+      function renderWeeklyChart() {
+        const svg = document.getElementById("weeklySvg");
+        const W = 640;
+        const H = 340;
+        const padL = 54;
+        const padR = 40;
+        const padT = 22;
+        const padB = 56;
+        const plotW = W - padL - padR;
+        const plotH = H - padT - padB;
+        const baseY = padT + plotH;
+
+        const maxRev = 3500000; // Clean ceiling above 3.32M peak
+        const maxRoas = 5.0;
+
+        const stepX = plotW / WEEKLY_DATA.length;
+        const barW = Math.min(13, stepX * 0.31);
+
+        let html = `
+          <defs>
+            <linearGradient id="wkRevGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="var(--bar-rev-end)"/>
+              <stop offset="100%" stop-color="var(--bar-rev-start)"/>
+            </linearGradient>
+            <linearGradient id="wkSpendGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="var(--bar-spend-end)"/>
+              <stop offset="100%" stop-color="var(--bar-spend-start)"/>
+            </linearGradient>
+          </defs>
+        `;
+
+        // Horizontal grid lines & Y-axes (Left: Revenue/Spend, Right: ROAS 0x-5x)
+        const gridSteps = 5;
+        for (let i = 0; i <= gridSteps; i++) {
+          const y = baseY - (plotH / gridSteps) * i;
+          const revTick = (maxRev / gridSteps) * i;
+          const roasTick = (maxRoas / gridSteps) * i;
+          html += `<line x1="${padL}" y1="${y.toFixed(1)}" x2="${W - padR}" y2="${y.toFixed(1)}" class="svg-grid-line"/>`;
+          html += `<text x="${padL - 8}" y="${(y + 3.5).toFixed(1)}" text-anchor="end" class="svg-axis-label">${i === 0 ? "0" : formatCompactMoney(revTick)}</text>`;
+          html += `<text x="${W - padR + 8}" y="${(y + 3.5).toFixed(1)}" text-anchor="start" class="svg-axis-label" style="fill:var(--roas-stroke); opacity:0.85;">${roasTick.toFixed(0)}x</text>`;
+        }
+
+        // Crosshair line
+        html += `<line id="wkCrosshair" x1="0" y1="${padT}" x2="0" y2="${baseY}" class="svg-crosshair"/>`;
+
+        // Bars & X-axis labels
+        const roasPoints = [];
+        WEEKLY_DATA.forEach((d, idx) => {
+          const cx = padL + stepX * idx + stepX / 2;
+          const spendH = (d.spend / maxRev) * plotH;
+          const revH = (d.revenue / maxRev) * plotH;
+          const roasY = baseY - (d.roas / maxRoas) * plotH;
+          roasPoints.push({ x: cx, y: roasY, data: d, idx });
+
+          const spendOpacity = state.series.spend ? 0.9 : 0;
+          const revOpacity = state.series.revenue ? 0.94 : 0;
+
+          html += `
+            <rect class="svg-bar" x="${(cx - barW - 1.5).toFixed(1)}" y="${(baseY - spendH).toFixed(1)}"
+              width="${barW.toFixed(1)}" height="${spendH.toFixed(1)}" rx="3.5"
+              fill="url(#wkSpendGrad)" opacity="${spendOpacity}"/>
+            <rect class="svg-bar" x="${(cx + 1.5).toFixed(1)}" y="${(baseY - revH).toFixed(1)}"
+              width="${barW.toFixed(1)}" height="${revH.toFixed(1)}" rx="3.5"
+              fill="url(#wkRevGrad)" opacity="${revOpacity}"/>
+            <text x="${cx.toFixed(1)}" y="${(baseY + 18).toFixed(1)}" text-anchor="end"
+              class="svg-axis-label" transform="rotate(-35 ${cx.toFixed(1)},${(baseY + 18).toFixed(1)})">${d.week}</text>
+          `;
+        });
+
+        // Smooth ROAS Curve (Catmull-Rom / cubic Bezier smoothing)
+        if (roasPoints.length > 1) {
+          let pathD = `M ${roasPoints[0].x.toFixed(1)} ${roasPoints[0].y.toFixed(1)}`;
+          for (let i = 0; i < roasPoints.length - 1; i++) {
+            const p0 = roasPoints[Math.max(0, i - 1)];
+            const p1 = roasPoints[i];
+            const p2 = roasPoints[i + 1];
+            const p3 = roasPoints[Math.min(roasPoints.length - 1, i + 2)];
+            const cp1x = p1.x + (p2.x - p0.x) / 6;
+            const cp1y = p1.y + (p2.y - p0.y) / 6;
+            const cp2x = p2.x - (p3.x - p1.x) / 6;
+            const cp2y = p2.y - (p3.y - p1.y) / 6;
+            pathD += ` C ${cp1x.toFixed(1)} ${cp1y.toFixed(1)}, ${cp2x.toFixed(1)} ${cp2y.toFixed(1)}, ${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`;
+          }
+          html += `<path d="${pathD}" class="svg-roas-path" opacity="${state.series.roas ? 1 : 0}"/>`;
+        }
+
+        // ROAS Nodes
+        roasPoints.forEach((pt) => {
+          html += `<circle class="svg-roas-node" id="roasNode-${pt.idx}" cx="${pt.x.toFixed(1)}" cy="${pt.y.toFixed(1)}" r="3.8" opacity="${state.series.roas ? 1 : 0}"/>`;
+        });
+
+        // Interactive Hover Columns
+        roasPoints.forEach((pt) => {
+          html += `<rect class="svg-hover-band" data-idx="${pt.idx}" x="${(pt.x - stepX / 2).toFixed(1)}" y="${padT}" width="${stepX.toFixed(1)}" height="${plotH}"/>`;
+        });
+
+        svg.innerHTML = html;
+
+        // Bind hover listeners
+        const crosshair = svg.querySelector("#wkCrosshair");
+        svg.querySelectorAll(".svg-hover-band").forEach((band) => {
+          const idx = Number(band.dataset.idx);
+          const pt = roasPoints[idx];
+          const d = pt.data;
+
+          band.addEventListener("pointerenter", (e) => {
+            crosshair.setAttribute("x1", pt.x.toFixed(1));
+            crosshair.setAttribute("x2", pt.x.toFixed(1));
+            crosshair.style.opacity = "1";
+
+            const node = svg.querySelector(`#roasNode-${idx}`);
+            if (node && state.series.roas) node.setAttribute("r", "6");
+
+            const tagHtml = d.note ? `<span class="tt-tag">${d.note}</span>` : "";
+            const ttHtml = `
+              <div class="tt-header">
+                <span>Week of ${d.week}</span>
+                ${tagHtml}
+              </div>
+              <div class="tt-row"><span class="tt-key">Weekly Net Revenue</span><span class="tt-val">${formatMoney(d.revenue, 0)}</span></div>
+              <div class="tt-row"><span class="tt-key">Weekly Spend</span><span class="tt-val">${formatMoney(d.spend, 0)}</span></div>
+              <div class="tt-row"><span class="tt-key">Blended ROAS</span><span class="tt-val" style="color:var(--roas-stroke);">${d.roas.toFixed(2)}x</span></div>
+            `;
+            showTooltip(ttHtml, e.clientX, e.clientY);
+          });
+
+          band.addEventListener("pointermove", (e) => moveTooltip(e.clientX, e.clientY));
+
+          band.addEventListener("pointerleave", () => {
+            crosshair.style.opacity = "0";
+            const node = svg.querySelector(`#roasNode-${idx}`);
+            if (node) node.setAttribute("r", "3.8");
+            hideTooltip();
+          });
+        });
+      }
+
+      /* ========================================================================
+         10. EVENT WIRING
+         ======================================================================== */
+      function initEvents() {
+        // Currency Switcher
+        const currSeg = document.getElementById("currencySegmented");
+        currSeg.querySelectorAll("button").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            if (btn.classList.contains("active")) return;
+            currSeg.querySelectorAll("button").forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
+            state.currency = btn.dataset.currency;
+            positionSlider("currencySegmented", "currencySlider");
+            renderKPIs();
+            renderChannels();
+            renderWeeklyChart();
+          });
+        });
+
+        // Theme Switcher
+        const themeBtn = document.getElementById("themeToggle");
+        const sunIcon = document.getElementById("themeIconSun");
+        const moonIcon = document.getElementById("themeIconMoon");
+        themeBtn.addEventListener("click", () => {
+          state.theme = state.theme === "dark" ? "light" : "dark";
+          document.documentElement.setAttribute("data-theme", state.theme);
+          sunIcon.style.display = state.theme === "dark" ? "block" : "none";
+          moonIcon.style.display = state.theme === "light" ? "block" : "none";
+          themeBtn.setAttribute("aria-label", state.theme === "dark" ? "Switch to Light Frosted Glass" : "Switch to Dark Liquid Glass");
+        });
+
+        // Channel Category Filter
+        const filterSeg = document.getElementById("channelFilterSegmented");
+        filterSeg.querySelectorAll("button").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            filterSeg.querySelectorAll("button").forEach((b) => {
+              b.classList.remove("active");
+              b.setAttribute("aria-selected", "false");
+            });
+            btn.classList.add("active");
+            btn.setAttribute("aria-selected", "true");
+            state.channelFilter = btn.dataset.filter;
+            positionSlider("channelFilterSegmented", "channelFilterSlider");
+            renderChannels();
+          });
+        });
+
+        // Table Column Sorting
+        document.querySelectorAll("#channelTable th[data-sort]").forEach((th) => {
+          th.addEventListener("click", () => {
+            const key = th.dataset.sort;
+            if (state.sortKey === key) {
+              state.sortDir = state.sortDir === "desc" ? "asc" : "desc";
+            } else {
+              state.sortKey = key;
+              state.sortDir = key === "name" ? "asc" : "desc";
+            }
+            renderChannels();
+          });
+        });
+
+        // Weekly Chart Series Toggles
+        document.querySelectorAll(".series-pill").forEach((pill) => {
+          pill.addEventListener("click", () => {
+            const s = pill.dataset.series;
+            state.series[s] = !state.series[s];
+            pill.classList.toggle("off", !state.series[s]);
+            pill.setAttribute("aria-pressed", String(state.series[s]));
+            renderWeeklyChart();
+          });
+        });
+
+        // QA Gate Popover Toggle
+        const qaBtn = document.getElementById("qaGateBtn");
+        const qaPopover = document.getElementById("qaPopover");
+        qaBtn.addEventListener("click", () => {
+          const isOpen = qaPopover.classList.toggle("open");
+          qaBtn.setAttribute("aria-expanded", String(isOpen));
+        });
+
+        // Keep sliding pills aligned on resize
+        window.addEventListener("resize", () => {
+          positionSlider("currencySegmented", "currencySlider");
+          positionSlider("channelFilterSegmented", "channelFilterSlider");
+        });
+      }
+
+      /* ========================================================================
+         11. INITIALIZE
+         ======================================================================== */
+      window.addEventListener("DOMContentLoaded", () => {
+        initSpecularSheen();
+        initEvents();
+        renderKPIs();
+        renderChannels();
+        renderWeeklyChart();
+
+        requestAnimationFrame(() => {
+          positionSlider("currencySegmented", "currencySlider");
+          positionSlider("channelFilterSegmented", "channelFilterSlider");
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
