@@ -46,7 +46,7 @@ Before any dashboard renders, [`scripts/qa_checks.py`](scripts/qa_checks.py) enf
 - **Static HTML & PNG Backups:** [`outputs/dashboard.html`](outputs/dashboard.html) | [`outputs/dashboard_snapshot.png`](outputs/dashboard_snapshot.png)
 - **1-Page Executive Findings Memo:** [`outputs/memo.pdf`](outputs/memo.pdf) | [`outputs/memo.md`](outputs/memo.md)
 - **Metric Dictionary & Verification Report:** [`outputs/metric_dictionary.md`](outputs/metric_dictionary.md) | [`outputs/verification_report.md`](outputs/verification_report.md)
-- **6-Slide Case Study Deck:** [`docs/case_study_6_slides.pdf`](docs/case_study_6_slides.pdf) *(source: [`docs/case_study_6_slides.html`](docs/case_study_6_slides.html))*
+- **7-Slide Case Study Deck:** [`docs/case_study_slides.pdf`](docs/case_study_slides.pdf) *(source: [`docs/case_study_slides.html`](docs/case_study_slides.html))*
 - **1-Page Paid Pilot Service Deck:** [`docs/pilot_service_deck_1_page.pdf`](docs/pilot_service_deck_1_page.pdf) *(source: [`docs/pilot_service_deck_1_page.html`](docs/pilot_service_deck_1_page.html))*
 - **Loom Walkthrough Script:** [`docs/loom_walkthrough_script.md`](docs/loom_walkthrough_script.md)
 
