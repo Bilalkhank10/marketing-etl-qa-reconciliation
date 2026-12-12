@@ -2,6 +2,10 @@
 
 > **Portfolio Demonstration using Synthetic/Public Data** — All brand names (*Noor Atelier*), ad accounts, and transaction exports in this repository are synthetic data created to demonstrate production-grade marketing analytics, automated data QA, and executive reporting workflows.
 
+## Executive Dashboard Preview
+
+![Noor Atelier — Q1 2025 Marketing Performance (Liquid Glass Dashboard)](outputs/dashboard_snapshot.png)
+
 ---
 
 ## Business Impact: Why Raw Exports Mislead Budget Decisions
